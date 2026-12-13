@@ -1,0 +1,82 @@
+{
+  "id": "03-hazmat-h-endorsement-dmv-pay-2027",
+  "title": "2027 US Hazmat (H) Endorsement CDL Pay Premium, TSA and FMCSA ELDT Guide",
+  "publishedDate": "2026-12-13",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "publisher": {
+    "name": "CDLJobs.Now",
+    "url": "https://cdljobs.now",
+    "operator": "O-mega Enterprise, Inc."
+  },
+  "primaryLiveUrl": "https://cdljobs.now/hazmat-cdl-jobs",
+  "summary": "151 jobs are open hauling hazmat , from 11 fleets' own hiring pages , 56 of them home every night . The ones that post an hourly rate mostly pay $25-$30 an hour . Federal 49 CFR 380.609 requires FMCSA-registered Hazmat ELDT theory plus a TSA Security Threat Assessment before the state DMV written test.",
+  "highlights": [
+    "Endorsement pay benchmark: +$4,500 to +$15,000/yr premium for H/N/T",
+    "Live Hazmat (H) benchmark on 13 Dec 2026: 151 open Hazmat-specific carrier roles paying $25-$30/hr typical base, with fuel/chemical X-endorsement roles reaching $30-$50/hr.",
+    "Mandatory federal steps: FMCSA Training Provider Registry Hazmat ELDT theory, TSA background check & fingerprinting, and 80% passing score on the state DMV Hazmat written exam."
+  ],
+  "columns": [
+    "Endorsement",
+    "Upfront cost",
+    "ELDT required",
+    "Pay bump",
+    "Typical annual",
+    "Payback"
+  ],
+  "rows": [
+    [
+      "HazMat (H)",
+      "$115-$185",
+      "Yes (theory)",
+      "+$0.05-$0.12/mi",
+      "$78,000-$102,000",
+      "1-2 wks"
+    ],
+    [
+      "Tanker (N)",
+      "$15-$45",
+      "No",
+      "+$0.06-$0.14/mi",
+      "$76,000-$105,000",
+      "1 wk"
+    ],
+    [
+      "X (HazMat + Tanker)",
+      "$130-$210",
+      "Yes (H theory)",
+      "+$0.10-$0.18/mi",
+      "$85,000-$115,000",
+      "1-2 wks"
+    ],
+    [
+      "Doubles / Triples (T)",
+      "$15-$45",
+      "No",
+      "+$0.05-$0.10/mi",
+      "$84,000-$112,000",
+      "1 wk"
+    ],
+    [
+      "Passenger (P) / Bus (S)",
+      "$80-$350",
+      "Yes (theory+BTW)",
+      "$24-$34/hr",
+      "$52,000-$72,000",
+      "2-4 wks"
+    ]
+  ],
+  "liveLinks": [
+    {
+      "label": "Live US Hazmat CDL Jobs",
+      "url": "https://cdljobs.now/hazmat-cdl-jobs"
+    },
+    {
+      "label": "Hazmat Endorsement Requirements & Pay",
+      "url": "https://cdljobs.now/endorsements/hazmat"
+    },
+    {
+      "label": "Free 2027 Hazmat CDL Practice Test (30 Questions)",
+      "url": "https://cdljobs.now/cdl-practice-test/hazmat"
+    }
+  ]
+}

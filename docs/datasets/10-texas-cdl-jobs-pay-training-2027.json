@@ -1,0 +1,80 @@
+{
+  "id": "10-texas-cdl-jobs-pay-training-2027",
+  "title": "2027 Texas CDL-A and CDL-B Jobs, City Pay Bands, Schools and Endorsements Benchmark",
+  "publishedDate": "2026-12-13",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "publisher": {
+    "name": "CDLJobs.Now",
+    "url": "https://cdljobs.now",
+    "operator": "O-mega Enterprise, Inc."
+  },
+  "primaryLiveUrl": "https://cdljobs.now/cdl-jobs/texas",
+  "summary": "638 live Class A & B openings in Texas from 47 fleets (331 home-daily) . Posted pay runs $25-$35 /hr (~ $1,125-$1,575/wk ) . Texas is the #1 US state for open CDL driving jobs on CDLJobs.Now with 638 live openings (331 home-daily) and zero state personal income tax.",
+  "highlights": [
+    "Texas live board snapshot (13 Dec 2026): 638 open CDL jobs across 47 hiring fleets, including 331 home-daily routes paying $25-$35/hr typical (~$1,125-$1,575/wk at 45 hrs).",
+    "Zero Texas state income tax boosts net weekly take-home pay by roughly $60-$110/week compared to high-tax states at identical gross CPM or hourly rates.",
+    "Core freight metros: Dallas-Fort Worth, Houston (Port & Petrochemical Hazmat/Tanker), San Antonio, Austin, El Paso, and Laredo border drayage."
+  ],
+  "columns": [
+    "Texas / South-Central Market",
+    "Open CDL Jobs",
+    "Home-Daily",
+    "Posted Pay Band"
+  ],
+  "rows": [
+    [
+      "CDL jobs in Texas",
+      "638",
+      "331",
+      "$25-$35/hr"
+    ],
+    [
+      "CDL jobs in Louisiana",
+      "150",
+      "69",
+      "$20-$30/hr"
+    ],
+    [
+      "CDL jobs in Arizona",
+      "126",
+      "54",
+      "$25-$35/hr"
+    ],
+    [
+      "CDL jobs in Oklahoma",
+      "83",
+      "35",
+      "$20-$35/hr"
+    ],
+    [
+      "CDL jobs in Arkansas",
+      "77",
+      "27",
+      "$20-$30/hr"
+    ],
+    [
+      "CDL jobs in New Mexico",
+      "33",
+      "18",
+      "$25-$35/hr"
+    ]
+  ],
+  "liveLinks": [
+    {
+      "label": "Live Texas CDL Jobs (638 Openings)",
+      "url": "https://cdljobs.now/cdl-jobs/texas"
+    },
+    {
+      "label": "Texas CDL Driver Pay Hub",
+      "url": "https://cdljobs.now/cdl-driver-pay-by-state/texas"
+    },
+    {
+      "label": "Home-Daily CDL Jobs in Texas",
+      "url": "https://cdljobs.now/home-daily-cdl-jobs/texas"
+    },
+    {
+      "label": "Free Texas CDL Practice Test",
+      "url": "https://cdljobs.now/cdl-practice-test/texas"
+    }
+  ]
+}

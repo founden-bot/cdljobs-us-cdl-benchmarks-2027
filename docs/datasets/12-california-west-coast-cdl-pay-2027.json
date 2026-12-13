@@ -1,0 +1,86 @@
+{
+  "id": "12-california-west-coast-cdl-pay-2027",
+  "title": "2027 California and West Coast CDL Driver Pay, Port Drayage and TWIC Benchmark",
+  "publishedDate": "2026-12-13",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "publisher": {
+    "name": "CDLJobs.Now",
+    "url": "https://cdljobs.now",
+    "operator": "O-mega Enterprise, Inc."
+  },
+  "primaryLiveUrl": "https://cdljobs.now/cdl-jobs/california",
+  "summary": "380 live Class A & B openings in California from 43 fleets (196 home-daily) . Posted pay runs $25-$40 /hr (~ $1,125-$1,800/wk ) .",
+  "highlights": [
+    "California live snapshot (13 Dec 2026): 380 open CDL jobs (196 home-daily) with a top-tier $25-$40/hr typical posted hourly band.",
+    "Port drayage & TWIC pay benchmark: $72K-$95K/yr home daily | $125.25 TWIC card",
+    "Covers I-5 corridor states (CA, OR, WA) plus NV, UT, and AZ distribution relays serving Los Angeles/Long Beach, Oakland, Seattle, and Tacoma ports."
+  ],
+  "columns": [
+    "West Coast / Mountain State",
+    "Open CDL Jobs",
+    "Home-Daily Jobs",
+    "Typical Posted Pay"
+  ],
+  "rows": [
+    [
+      "CDL jobs in California",
+      "380",
+      "196",
+      "$25-$40/hr"
+    ],
+    [
+      "CDL jobs in Washington",
+      "147",
+      "75",
+      "$30-$40/hr"
+    ],
+    [
+      "CDL jobs in Colorado",
+      "131",
+      "69",
+      "$25-$40/hr"
+    ],
+    [
+      "CDL jobs in Arizona",
+      "126",
+      "54",
+      "$25-$35/hr"
+    ],
+    [
+      "CDL jobs in Oregon",
+      "109",
+      "55",
+      "$30-$35/hr"
+    ],
+    [
+      "CDL jobs in Utah",
+      "72",
+      "26",
+      "$25-$35/hr"
+    ],
+    [
+      "CDL jobs in Nevada",
+      "65",
+      "20",
+      "$30-$40/hr"
+    ]
+  ],
+  "liveLinks": [
+    {
+      "label": "Live California CDL Jobs (380)",
+      "url": "https://cdljobs.now/cdl-jobs/california"
+    },
+    {
+      "label": "California CDL Driver Pay Hub",
+      "url": "https://cdljobs.now/cdl-driver-pay-by-state/california"
+    },
+    {
+      "label": "Port Drayage, Intermodal & TWIC Pay Guide",
+      "url": "https://cdljobs.now/cdl-pay-guides/port-drayage-intermodal-twic-pay"
+    },
+    {
+      "label": "Free California CDL Practice Test",
+      "url": "https://cdljobs.now/cdl-practice-test/california"
+    }
+  ]
+}

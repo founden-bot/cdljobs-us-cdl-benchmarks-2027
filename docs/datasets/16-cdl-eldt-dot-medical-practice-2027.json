@@ -1,0 +1,78 @@
+{
+  "id": "16-cdl-eldt-dot-medical-practice-2027",
+  "title": "2027 US FMCSA ELDT Theory, DOT Physical Medical Card and CDL Permit Study Guide",
+  "publishedDate": "2026-12-13",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "publisher": {
+    "name": "CDLJobs.Now",
+    "url": "https://cdljobs.now",
+    "operator": "O-mega Enterprise, Inc."
+  },
+  "primaryLiveUrl": "https://cdljobs.now/dot-physical-cdl-medical-card",
+  "summary": "Step-by-step 2027 federal roadmap for new commercial drivers: DOT physical medical card (49 CFR 391.41), CLP written tests (80% pass mark), FMCSA ELDT theory and behind-the-wheel rules, and rookie-to-3-year CDL pay progression.",
+  "highlights": [
+    "Experience pay curve highlight: $55K rookie -> $80K at 1 yr -> $100K+ at 3 yrs",
+    "Step 1: Pass a DOT physical with an FMCSA National Registry medical examiner (Form MCSA-5876, valid up to 24 months).",
+    "Step 2: Pass state DMV General Knowledge, Air Brakes, and Combination Vehicles tests (80% pass mark) to earn your CLP, hold for 14 days, complete FMCSA ELDT theory + behind-the-wheel, and pass the CDL road skills exam."
+  ],
+  "columns": [
+    "Experience",
+    "Typical CPM",
+    "Local hourly",
+    "Weekly gross",
+    "Annual gross",
+    "Top lanes unlocked"
+  ],
+  "rows": [
+    [
+      "0-6 mo (Rookie)",
+      "$0.46-$0.56/mi",
+      "$22-$27/hr",
+      "$1,050-$1,300",
+      "$52,000-$65,000",
+      "OTR, Training, Beverage"
+    ],
+    [
+      "6-12 months",
+      "$0.54-$0.64/mi",
+      "$25-$30/hr",
+      "$1,250-$1,500",
+      "$62,500-$75,000",
+      "Regional, Dedicated"
+    ],
+    [
+      "1-2 years clean",
+      "$0.64-$0.76/mi",
+      "$29-$34/hr",
+      "$1,450-$1,800",
+      "$72,500-$90,000",
+      "LTL, Foodservice, Tanker"
+    ],
+    [
+      "3+ years clean",
+      "$0.75-$0.88/mi",
+      "$33-$40/hr",
+      "$1,750-$2,250",
+      "$87,500-$112,500",
+      "Private Fleet, LTL Top Scale"
+    ]
+  ],
+  "liveLinks": [
+    {
+      "label": "DOT Physical & CDL Medical Card Guide",
+      "url": "https://cdljobs.now/dot-physical-cdl-medical-card"
+    },
+    {
+      "label": "Free 2027 CDL General Knowledge Practice Test",
+      "url": "https://cdljobs.now/cdl-practice-test/general-knowledge"
+    },
+    {
+      "label": "No-Experience CDL Jobs & Entry-Level Carriers",
+      "url": "https://cdljobs.now/no-experience-cdl-jobs"
+    },
+    {
+      "label": "Rookie vs 1-Year vs 3-Year CDL Pay Guide",
+      "url": "https://cdljobs.now/cdl-pay-guides/rookie-vs-1-year-vs-3-year-cdl-pay"
+    }
+  ]
+}

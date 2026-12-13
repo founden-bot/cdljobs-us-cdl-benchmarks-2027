@@ -1,0 +1,92 @@
+{
+  "id": "11-pennsylvania-ohio-midwest-cdl-2027",
+  "title": "2027 Pennsylvania, Ohio, Illinois, Indiana and Michigan CDL Jobs and School Cost Benchmark",
+  "publishedDate": "2026-12-13",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "publisher": {
+    "name": "CDLJobs.Now",
+    "url": "https://cdljobs.now",
+    "operator": "O-mega Enterprise, Inc."
+  },
+  "primaryLiveUrl": "https://cdljobs.now/cdl-jobs/pennsylvania",
+  "summary": "Live CDL job volume, home-daily openings, posted hourly pay bands, and verified CDL school tuition across the five core Midwest and Mid-Atlantic manufacturing/freight hubs (PA, OH, IL, IN, MI).",
+  "highlights": [
+    "Combined live openings on 13 Dec 2026 across PA (538), OH (468), IL (386), IN (349), and MI: over 2,000 open US CDL positions along the I-70/I-76/I-80/I-90 freight belt.",
+    "Illinois posts a $25-$40/hr typical pay band driven by Chicago intermodal drayage, LTL linehaul, and grocery distribution fleets.",
+    "Includes verified in-state CDL school tuition and DMV fee figures for Pennsylvania, Ohio, Illinois, and Michigan from state-licensed training providers."
+  ],
+  "columns": [
+    "State",
+    "Open CDL Jobs",
+    "Home-Daily Jobs",
+    "Typical Posted Pay"
+  ],
+  "rows": [
+    [
+      "CDL jobs in Pennsylvania",
+      "538",
+      "282",
+      "$25-$35/hr"
+    ],
+    [
+      "CDL jobs in Ohio",
+      "468",
+      "236",
+      "$25-$35/hr"
+    ],
+    [
+      "CDL jobs in Illinois",
+      "386",
+      "197",
+      "$25-$40/hr"
+    ],
+    [
+      "CDL jobs in Indiana",
+      "349",
+      "198",
+      "$25-$35/hr"
+    ],
+    [
+      "CDL jobs in Wisconsin",
+      "259",
+      "151",
+      "$25-$35/hr"
+    ],
+    [
+      "CDL jobs in Michigan",
+      "210",
+      "113",
+      "$25-$35/hr"
+    ],
+    [
+      "CDL jobs in Missouri",
+      "206",
+      "91",
+      "$25-$35/hr"
+    ],
+    [
+      "CDL jobs in Kentucky",
+      "166",
+      "90",
+      "$25-$35/hr"
+    ]
+  ],
+  "liveLinks": [
+    {
+      "label": "Live Pennsylvania CDL Jobs (538)",
+      "url": "https://cdljobs.now/cdl-jobs/pennsylvania"
+    },
+    {
+      "label": "Live Ohio CDL Jobs (468)",
+      "url": "https://cdljobs.now/cdl-jobs/ohio"
+    },
+    {
+      "label": "Live Illinois CDL Jobs (386)",
+      "url": "https://cdljobs.now/cdl-jobs/illinois"
+    },
+    {
+      "label": "Live Indiana CDL Jobs (349)",
+      "url": "https://cdljobs.now/cdl-jobs/indiana"
+    }
+  ]
+}

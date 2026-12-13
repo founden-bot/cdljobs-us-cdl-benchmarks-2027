@@ -1,0 +1,104 @@
+{
+  "id": "14-new-york-northeast-cdl-jobs-pay-2027",
+  "title": "2027 New York, New Jersey and Northeast CDL Jobs, LTL Pay and Training Benchmark",
+  "publishedDate": "2026-12-13",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "publisher": {
+    "name": "CDLJobs.Now",
+    "url": "https://cdljobs.now",
+    "operator": "O-mega Enterprise, Inc."
+  },
+  "primaryLiveUrl": "https://cdljobs.now/cdl-jobs/new-york",
+  "summary": "348 live Class A & B openings in New York from 41 fleets (232 home-daily) . Posted pay runs $25-$35 /hr (~ $1,125-$1,575/wk ) . High-density Northeast I-95 and I-87/I-90 corridor openings with strong local home-daily shares (67% in New York) and regional LTL hourly premiums.",
+  "highlights": [
+    "New York live snapshot (13 Dec 2026): 348 open CDL jobs, 232 home-daily (66.7%), paying $25-$35/hr typical with regional LTL and NYC/NJ metro routes reaching $35-$45/hr.",
+    "New Jersey / Philadelphia corridor offers dense port drayage (Port Newark/Elizabeth), LTL terminals, and licensed state CDL schools.",
+    "Covers NY, NJ, MA, CT, MD, DE, NH, ME, VT, and RI hiring volumes and posted pay ranges."
+  ],
+  "columns": [
+    "Northeast State",
+    "Open CDL Jobs",
+    "Home-Daily Jobs",
+    "Typical Posted Pay"
+  ],
+  "rows": [
+    [
+      "CDL jobs in New York",
+      "348",
+      "232",
+      "$25-$35/hr"
+    ],
+    [
+      "CDL jobs in Maryland",
+      "148",
+      "91",
+      "$25-$45/hr"
+    ],
+    [
+      "CDL jobs in Massachusetts",
+      "145",
+      "98",
+      "$30-$35/hr"
+    ],
+    [
+      "CDL jobs in New Jersey",
+      "145",
+      "81",
+      "$30-$35/hr"
+    ],
+    [
+      "CDL jobs in Connecticut",
+      "101",
+      "58",
+      "$25-$35/hr"
+    ],
+    [
+      "CDL jobs in Maine",
+      "42",
+      "23",
+      "$25-$35/hr"
+    ],
+    [
+      "CDL jobs in New Hampshire",
+      "38",
+      "22",
+      "$30-$35/hr"
+    ],
+    [
+      "CDL jobs in Vermont",
+      "34",
+      "22",
+      "$30-$40/hr"
+    ],
+    [
+      "CDL jobs in Delaware",
+      "26",
+      "15",
+      "$25-$30/hr"
+    ],
+    [
+      "CDL jobs in Rhode Island",
+      "20",
+      "9",
+      "$30-$35/hr"
+    ]
+  ],
+  "liveLinks": [
+    {
+      "label": "Live New York CDL Jobs (348)",
+      "url": "https://cdljobs.now/cdl-jobs/new-york"
+    },
+    {
+      "label": "Live New Jersey CDL Jobs",
+      "url": "https://cdljobs.now/cdl-jobs/new-jersey"
+    },
+    {
+      "label": "Home-Daily CDL Jobs in New York",
+      "url": "https://cdljobs.now/home-daily-cdl-jobs/new-york"
+    },
+    {
+      "label": "New Jersey CDL School Cost & Funding",
+      "url": "https://cdljobs.now/cdl-school-cost/new-jersey"
+    }
+  ]
+}

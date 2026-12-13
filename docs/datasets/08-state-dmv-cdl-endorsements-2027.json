@@ -1,0 +1,106 @@
+{
+  "id": "08-state-dmv-cdl-endorsements-2027",
+  "title": "2027 US State DMV CDL Endorsements (H, N, X, T, P, S) and Knowledge Test Reference",
+  "publishedDate": "2026-12-13",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "publisher": {
+    "name": "CDLJobs.Now",
+    "url": "https://cdljobs.now",
+    "operator": "O-mega Enterprise, Inc."
+  },
+  "primaryLiveUrl": "https://cdljobs.now/endorsements",
+  "summary": "Complete federal and state DMV reference for every commercial driver's license endorsement (Hazmat H, Tanker N, Combination X, Doubles/Triples T, Passenger P, School Bus S), ELDT triggers, road test rules, and live carrier pay bands.",
+  "highlights": [
+    "Under 49 CFR 383.135, every US state DMV requires an 80% minimum passing score on each CDL knowledge and endorsement test.",
+    "Under 49 CFR 383.25(e), new drivers must hold a Commercial Learner's Permit (CLP) for at least 14 days before taking the CDL skills exam.",
+    "CDLJobs.Now provides 165 free practice questions mapped directly to national CDL manual sections across all 6 core exams and all 51 state practice pages."
+  ],
+  "columns": [
+    "CDL Exam / Endorsement",
+    "Free Questions",
+    "80% Pass Mark",
+    "Direct Practice URL"
+  ],
+  "rows": [
+    [
+      "General Knowledge",
+      "40",
+      "32 right (or 8/10 Quick)",
+      "https://cdljobs.now/cdl-practice-test/general-knowledge"
+    ],
+    [
+      "Air Brakes",
+      "30",
+      "24 right (or 8/10 Quick)",
+      "https://cdljobs.now/cdl-practice-test/air-brakes"
+    ],
+    [
+      "Combination Vehicles",
+      "25",
+      "20 right (or 8/10 Quick)",
+      "https://cdljobs.now/cdl-practice-test/combination-vehicles"
+    ],
+    [
+      "Hazmat",
+      "30",
+      "24 right (or 8/10 Quick)",
+      "https://cdljobs.now/cdl-practice-test/hazmat"
+    ],
+    [
+      "Tank Vehicles",
+      "20",
+      "16 right (or 8/10 Quick)",
+      "https://cdljobs.now/cdl-practice-test/tank-vehicles"
+    ],
+    [
+      "Doubles Triples",
+      "20",
+      "16 right (or 8/10 Quick)",
+      "https://cdljobs.now/cdl-practice-test/doubles-triples"
+    ],
+    [
+      "HazMat (H)",
+      "ELDT: Required",
+      "Road test: Written only",
+      "151 open | $25-$30/hr"
+    ],
+    [
+      "Tanker (N)",
+      "ELDT: No",
+      "Road test: Written only",
+      "51 open | $30-$35/hr"
+    ],
+    [
+      "Doubles/Triples (T)",
+      "ELDT: No",
+      "Road test: Written only",
+      "220 open | $30-$50/hr"
+    ],
+    [
+      "Passenger (P)",
+      "ELDT: Required",
+      "Road test: Required",
+      "472 open | $25-$35/hr"
+    ],
+    [
+      "School Bus (S)",
+      "ELDT: Required",
+      "Road test: Required",
+      "217 open | $25-$30/hr"
+    ]
+  ],
+  "liveLinks": [
+    {
+      "label": "US CDL Endorsements Guide & Live Jobs",
+      "url": "https://cdljobs.now/endorsements"
+    },
+    {
+      "label": "Free 2027 CDL Practice Tests (All 6 Exams)",
+      "url": "https://cdljobs.now/cdl-practice-test"
+    },
+    {
+      "label": "Hazmat & Tanker Endorsement Pay Premiums",
+      "url": "https://cdljobs.now/hazmat-tanker-endorsement-pay"
+    }
+  ]
+}

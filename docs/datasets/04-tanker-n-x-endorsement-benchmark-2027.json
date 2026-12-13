@@ -1,0 +1,74 @@
+{
+  "id": "04-tanker-n-x-endorsement-benchmark-2027",
+  "title": "2027 US Tanker (N) and X-Endorsement CDL Pay, Fuel Hauler and Bulk Tanker Benchmark",
+  "publishedDate": "2026-12-13",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "publisher": {
+    "name": "CDLJobs.Now",
+    "url": "https://cdljobs.now",
+    "operator": "O-mega Enterprise, Inc."
+  },
+  "primaryLiveUrl": "https://cdljobs.now/tanker-cdl-jobs",
+  "summary": "51 jobs are open driving tankers , from 7 fleets' own hiring pages , 5 of them home every night . The ones that post an hourly rate mostly pay $30-$35 an hour . Tanker (N) requires only a written DMV knowledge test (80% federal pass mark, no separate ELDT or road test), while combining Hazmat + Tanker unlocks the high-paying X endorsement.",
+  "highlights": [
+    "Live Tanker (N) carrier roles on CDLJobs.Now (13 Dec 2026): typical posted pay of $30-$35/hr across 51 dedicated tanker openings, plus 151 Hazmat and 220 Doubles/Triples openings.",
+    "Fuel haulers and chemical bulk tankers combining H+N (X endorsement) frequently offer home-daily shift schedules and top-quartile hourly pay.",
+    "Includes 20 free national CDL manual Tank Vehicles practice questions with surge, baffled/smooth-bore, and center-of-gravity explanations."
+  ],
+  "columns": [
+    "Endorsement",
+    "FMCSA ELDT",
+    "Skills / Road Test",
+    "Open Roles & Posted Pay"
+  ],
+  "rows": [
+    [
+      "HazMat (H)",
+      "Required",
+      "Written only",
+      "151 open | $25-$30/hr"
+    ],
+    [
+      "Tanker (N)",
+      "No",
+      "Written only",
+      "51 open | $30-$35/hr"
+    ],
+    [
+      "Doubles/Triples (T)",
+      "No",
+      "Written only",
+      "220 open | $30-$50/hr"
+    ],
+    [
+      "Passenger (P)",
+      "Required",
+      "Required",
+      "472 open | $25-$35/hr"
+    ],
+    [
+      "School Bus (S)",
+      "Required",
+      "Required",
+      "217 open | $25-$30/hr"
+    ]
+  ],
+  "liveLinks": [
+    {
+      "label": "Live US Tanker CDL Jobs",
+      "url": "https://cdljobs.now/tanker-cdl-jobs"
+    },
+    {
+      "label": "Fuel Hauler CDL Jobs",
+      "url": "https://cdljobs.now/fuel-hauler-cdl-jobs"
+    },
+    {
+      "label": "Bulk Tanker CDL Jobs",
+      "url": "https://cdljobs.now/bulk-tanker-cdl-jobs"
+    },
+    {
+      "label": "Free 2027 CDL Tanker Practice Test",
+      "url": "https://cdljobs.now/cdl-practice-test/tank-vehicles"
+    }
+  ]
+}

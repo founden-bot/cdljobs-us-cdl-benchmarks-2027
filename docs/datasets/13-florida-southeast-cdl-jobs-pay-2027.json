@@ -1,0 +1,98 @@
+{
+  "id": "13-florida-southeast-cdl-jobs-pay-2027",
+  "title": "2027 Florida, Georgia and Southeast US CDL Jobs, Home-Daily Routes and Pay Benchmark",
+  "publishedDate": "2026-12-13",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "publisher": {
+    "name": "CDLJobs.Now",
+    "url": "https://cdljobs.now",
+    "operator": "O-mega Enterprise, Inc."
+  },
+  "primaryLiveUrl": "https://cdljobs.now/cdl-jobs/florida",
+  "summary": "358 live Class A & B openings in Florida from 40 fleets (215 home-daily) . Posted pay runs $25-$35 /hr (~ $1,125-$1,575/wk ) . Covers high-growth I-95, I-75, and I-10 Southeast freight states including Florida, Georgia, North Carolina, Tennessee, Virginia, and South Carolina.",
+  "highlights": [
+    "Florida live snapshot (13 Dec 2026): 358 open CDL jobs with 60% home-daily (215 local/Class B openings) and zero state income tax.",
+    "Georgia (Atlanta / Savannah Port), North Carolina (Charlotte / Raleigh), and Tennessee (Memphis / Nashville) form the Southeast LTL and dedicated regional core.",
+    "High concentration of foodservice, beverage delivery, fuel hauling, and regional dedicated Class A routes."
+  ],
+  "columns": [
+    "Southeast State",
+    "Open CDL Jobs",
+    "Home-Daily Jobs",
+    "Typical Posted Pay"
+  ],
+  "rows": [
+    [
+      "CDL jobs in Florida",
+      "358",
+      "215",
+      "$25-$35/hr"
+    ],
+    [
+      "CDL jobs in Georgia",
+      "311",
+      "143",
+      "$25-$35/hr"
+    ],
+    [
+      "CDL jobs in Virginia",
+      "262",
+      "125",
+      "$25-$40/hr"
+    ],
+    [
+      "CDL jobs in North Carolina",
+      "235",
+      "118",
+      "$25-$35/hr"
+    ],
+    [
+      "CDL jobs in Tennessee",
+      "212",
+      "110",
+      "$25-$35/hr"
+    ],
+    [
+      "CDL jobs in South Carolina",
+      "147",
+      "75",
+      "$25-$35/hr"
+    ],
+    [
+      "CDL jobs in Alabama",
+      "132",
+      "70",
+      "$25-$35/hr"
+    ],
+    [
+      "CDL jobs in Mississippi",
+      "72",
+      "26",
+      "$25-$30/hr"
+    ],
+    [
+      "CDL jobs in West Virginia",
+      "57",
+      "24",
+      "$25-$35/hr"
+    ]
+  ],
+  "liveLinks": [
+    {
+      "label": "Live Florida CDL Jobs (358)",
+      "url": "https://cdljobs.now/cdl-jobs/florida"
+    },
+    {
+      "label": "Live Georgia CDL Jobs",
+      "url": "https://cdljobs.now/cdl-jobs/georgia"
+    },
+    {
+      "label": "Live North Carolina CDL Jobs",
+      "url": "https://cdljobs.now/cdl-jobs/north-carolina"
+    },
+    {
+      "label": "Home-Daily CDL Jobs in Florida",
+      "url": "https://cdljobs.now/home-daily-cdl-jobs/florida"
+    }
+  ]
+}

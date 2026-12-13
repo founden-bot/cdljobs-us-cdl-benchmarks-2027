@@ -1,0 +1,113 @@
+{
+  "id": "05-owner-operator-costs-net-pay-2027",
+  "title": "2027 US Owner-Operator Authority Costs, Factoring, Insurance and Net Pay Benchmark",
+  "publishedDate": "2026-12-13",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "publisher": {
+    "name": "CDLJobs.Now",
+    "url": "https://cdljobs.now",
+    "operator": "O-mega Enterprise, Inc."
+  },
+  "primaryLiveUrl": "https://cdljobs.now/owner-operator-costs",
+  "summary": "Compiles verified federal FMCSA authority filings (49 CFR 360.3, 49 U.S.C. 13304, 49 CFR 382.103), freight factoring rates, load boards, and company-driver vs owner-operator net pay.",
+  "highlights": [
+    "Net pay comparison highlight: $1.40-$1.65/mi true O/O operating cost",
+    "Federal startup baseline: $300 FMCSA operating authority (MC) filing fee, Form BOC-3 process agent filing, UCR registration, HVUT Form 2290 ($550/yr at 75,000+ lbs), and mandatory DOT random drug & alcohol testing consortium.",
+    "Includes Truth-in-Leasing rules (49 CFR Part 376) for drivers weighing leasing on to a carrier versus running under their own MC authority."
+  ],
+  "columns": [
+    "Cost Category",
+    "Published Rate / Fee",
+    "Federal Rule & Practical Detail"
+  ],
+  "rows": [
+    [
+      "Operating authority (MC number)",
+      "$300 for each application",
+      "FMCSA's filing fee for motor carrier operating authority, the authority to haul for hire across state lines."
+    ],
+    [
+      "Process agents (Form BOC-3)",
+      "No federal fee; the process agent company sets its own price",
+      "A carrier names an agent in each state it operates in who can accept court papers for it, filed on Form BOC-3."
+    ],
+    [
+      "Public liability insurance (the federal minimum)",
+      "$750,000 of coverage for general freight; $1,000,000 for oil and most hazardous materials; $5,000,000 for the most dangerous loads",
+      "The minimum coverage the law sets for a for-hire carrier across state lines; the premium is what your insurer quotes."
+    ],
+    [
+      "Unified Carrier Registration (UCR)",
+      "$46 for the 2026 year and $55 for 2027, with 0 to 2 vehicles",
+      "A yearly fee per carrier; more vehicles put you in a higher bracket."
+    ],
+    [
+      "Heavy vehicle use tax (IRS Form 2290)",
+      "$100 a year for a truck at 55,000 lb, rising to $550 for one over 75,000 lb ($540 at 74,001 to 75,000 lb)",
+      "A yearly federal tax on each truck of 55,000 lb or more."
+    ],
+    [
+      "IFTA fuel tax license",
+      "Set by your base state",
+      "One fuel tax license and one quarterly return, filed with your base state, for the fuel you buy and burn in every member state and province."
+    ],
+    [
+      "IRP apportioned plates",
+      "Set by each state you drive in, by your miles there",
+      "One registration whose plate fees are shared among the states and provinces by the miles you drive in each."
+    ],
+    [
+      "DOT drug and alcohol testing consortium",
+      "Set by the consortium provider (for example, $85 a year for a solo owner-operator at Vertical Identity, read 4 December 2026)",
+      "A solo owner-operator driving under their own authority must join a random drug and alcohol testing pool of two or more covered drivers."
+    ],
+    [
+      "Freight factoring: Outgo (DAT's factoring company)",
+      "No base rate published; the fee falls to 1.0% on what you spend with its Outgo debit card. Wires $20, ACH transfers free",
+      "It says funds arrive within 4 hours, with non-recourse factoring, no annual contract and no reserves."
+    ],
+    [
+      "Freight factoring: eCapital",
+      "No rate published: it says costs depend on the services you use and the invoices it collects",
+      "It says it funds in as little as 1 hour, offers recourse and non-recourse factoring and asks for no long-term contract."
+    ],
+    [
+      "Freight factoring: Bobtail",
+      "No rate published: it says same-day payment minus a low flat fee",
+      "It says there is no long-term contract and you can cancel any time in the first 90 days without penalty."
+    ],
+    [
+      "Fuel card: Coast",
+      "$4 a month for each card user who spends that month; 2.5% on international transactions",
+      "It says it pays up to 9 cents back a gallon and 1% back on other spending, with no personal guarantee and no effect on your credit score."
+    ],
+    [
+      "Load board: 123Loadboard",
+      "$39 to $79 a month by plan (Standard $39, Premium $59, Premium Plus $79), month-to-month with no long-term contract",
+      "Premium adds broker credit scores, days-to-pay and routing; Premium Plus adds rate check. Code 82640 gives new users 30 days free instead of the standard 10-day trial (verified 5 December 2026)."
+    ],
+    [
+      "Load board: DAT One",
+      "$59 to $339 a month by plan; $149 a month for the plan it recommends for new owner-operators",
+      "It recommends its Pro plan, $169 a month, for owner-operators with 1 to 3 trucks. Its mobile app is in every plan."
+    ]
+  ],
+  "liveLinks": [
+    {
+      "label": "Owner-Operator Startup & Operating Costs Guide",
+      "url": "https://cdljobs.now/owner-operator-costs"
+    },
+    {
+      "label": "Owner-Operator & Lease-Purchase CDL Jobs",
+      "url": "https://cdljobs.now/roles/owner-operator"
+    },
+    {
+      "label": "Company Driver vs Owner-Operator Net Pay Guide",
+      "url": "https://cdljobs.now/cdl-pay-guides/company-driver-vs-owner-operator-net-pay"
+    },
+    {
+      "label": "CPM & Per-Diem Take-Home Calculator",
+      "url": "https://cdljobs.now/calculators/cdl-cpm-take-home"
+    }
+  ]
+}

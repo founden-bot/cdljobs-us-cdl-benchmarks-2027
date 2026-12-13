@@ -1,0 +1,73 @@
+{
+  "id": "06-paid-cdl-training-school-costs-2027",
+  "title": "2027 US Paid CDL Training, State CDL School Tuition and WIOA Funding Benchmark",
+  "publishedDate": "2026-12-13",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "publisher": {
+    "name": "CDLJobs.Now",
+    "url": "https://cdljobs.now",
+    "operator": "O-mega Enterprise, Inc."
+  },
+  "primaryLiveUrl": "https://cdljobs.now/paid-cdl-training",
+  "summary": "Benchmarks published Class A CDL school tuition, state DMV permit/exam fees, WIOA grant pathways, and carrier-sponsored paid CDL training ROI across major US training states.",
+  "highlights": [
+    "Training ROI highlight: 7-12 wk private school payback vs 12-mo contract",
+    "Federal 49 CFR 380.609 mandates Entry-Level Driver Training (ELDT) theory and behind-the-wheel instruction from an FMCSA Training Provider Registry school before a first Class A or B skills test.",
+    "Compares upfront private school tuition + WIOA grants (zero carrier contract) against carrier-paid CDL training academies (typically 9-12 month commitment)."
+  ],
+  "columns": [
+    "Training path",
+    "Upfront cost",
+    "Contract",
+    "Year-1 gross",
+    "Early-exit fee"
+  ],
+  "rows": [
+    [
+      "State WIOA Grant + School",
+      "$0-$350",
+      "None",
+      "$58,000-$72,000",
+      "$0"
+    ],
+    [
+      "Private CDL School (Cash)",
+      "$4,500-$7,500",
+      "None",
+      "$58,000-$72,000",
+      "$0"
+    ],
+    [
+      "LTL Driver Apprentice",
+      "$0",
+      "0-12 mo",
+      "$62,000-$76,000",
+      "$0-$4,000"
+    ],
+    [
+      "Mega-Carrier Paid School",
+      "$0-$250",
+      "9-12 mo",
+      "$48,000-$60,000",
+      "$5,000-$10,000"
+    ]
+  ],
+  "liveLinks": [
+    {
+      "label": "Paid CDL Training Programs & Jobs",
+      "url": "https://cdljobs.now/paid-cdl-training"
+    },
+    {
+      "label": "CDL School Cost by State",
+      "url": "https://cdljobs.now/cdl-school-cost"
+    },
+    {
+      "label": "FMCSA CDL School Directory (All 50 States)",
+      "url": "https://cdljobs.now/cdl-schools"
+    },
+    {
+      "label": "CDL School ROI Calculator",
+      "url": "https://cdljobs.now/calculators/cdl-school-roi"
+    }
+  ]
+}

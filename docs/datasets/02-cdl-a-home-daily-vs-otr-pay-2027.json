@@ -1,0 +1,82 @@
+{
+  "id": "02-cdl-a-home-daily-vs-otr-pay-2027",
+  "title": "2027 US CDL-A Home-Daily, Local, Dedicated, Regional and OTR Pay Benchmark",
+  "publishedDate": "2026-12-13",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "publisher": {
+    "name": "CDLJobs.Now",
+    "url": "https://cdljobs.now",
+    "operator": "O-mega Enterprise, Inc."
+  },
+  "primaryLiveUrl": "https://cdljobs.now/home-daily-cdl-jobs",
+  "summary": "Measured across live carrier postings on CDLJobs.Now (Find routes that bring you home daily and browse 4,285 open local CDL jobs, including 2,846 Local and 1,439 Class B routes in 50 states and DC . Check each posting for its schedule. The ones that post an hourly rate mostly pay $25-$35 an hour .).",
+  "highlights": [
+    "Headline pay benchmark: $1,450-$1,950/wk local vs $1,350-$1,800/wk OTR",
+    "Find routes that bring you home daily and browse 4,285 open local CDL jobs, including 2,846 Local and 1,439 Class B routes in 50 states and DC . Check each posting for its schedule. The ones that post an hourly rate mostly pay $25-$35 an hour .",
+    "Compares hourly home-daily routes, dedicated customer lanes, regional weekly runs, and OTR cents-per-mile (CPM) schedules side by side."
+  ],
+  "columns": [
+    "Route type",
+    "Pay basis",
+    "Weekly gross",
+    "Annual gross",
+    "Hours / wk",
+    "Home time"
+  ],
+  "rows": [
+    [
+      "Local LTL Linehaul",
+      "$0.75-$0.86/mi",
+      "$1,650-$2,150",
+      "$82,500-$107,500",
+      "50-55 hrs",
+      "Every day"
+    ],
+    [
+      "Local City P&D / Dedicated",
+      "$28-$36/hr",
+      "$1,400-$1,850",
+      "$70,000-$92,500",
+      "48-55 hrs",
+      "Every day"
+    ],
+    [
+      "Regional Dry Van / Reefer",
+      "$0.62-$0.72/mi",
+      "$1,400-$1,750",
+      "$70,000-$87,500",
+      "55-60 hrs",
+      "Weekly"
+    ],
+    [
+      "OTR Dry Van (48-State)",
+      "$0.55-$0.68/mi",
+      "$1,300-$1,700",
+      "$65,000-$85,000",
+      "60-68 hrs",
+      "2-3 wks out"
+    ],
+    [
+      "OTR Specialized / HazMat",
+      "$0.70-$0.85/mi",
+      "$1,650-$2,100",
+      "$82,500-$105,000",
+      "58-65 hrs",
+      "1-2 wks out"
+    ]
+  ],
+  "liveLinks": [
+    {
+      "label": "Live Home-Daily CDL Jobs Nationwide",
+      "url": "https://cdljobs.now/home-daily-cdl-jobs"
+    },
+    {
+      "label": "Class A CDL Jobs & Pay",
+      "url": "https://cdljobs.now/class-a-cdl-jobs"
+    },
+    {
+      "label": "Home-Daily vs Regional vs OTR Pay Guide",
+      "url": "https://cdljobs.now/cdl-pay-guides/home-daily-vs-regional-vs-otr-pay"
+    }
+  ]
+}

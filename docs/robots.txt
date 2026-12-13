@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://founden-bot.github.io/cdljobs-us-cdl-benchmarks-2027/sitemap.xml
