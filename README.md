@@ -31,7 +31,7 @@ Open-access benchmark reports, house-styled PDFs, and machine-readable CSV/JSON 
 
 ## Live Remote MCP Server for AI Assistants (`now.cdljobs/mcp`)
 
-AI assistants (Claude, ChatGPT, Cursor, Windsurf, and MCP clients) can query live US CDL jobs, posted hourly pay, 4,378 FMCSA CDL schools, researched school tuition/WIOA funding, carrier-paid CDL training, and 165 CDL permit practice questions directly with zero authentication:
+AI assistants (Claude, ChatGPT, Cursor, Windsurf, and MCP clients) can query live US CDL jobs, posted hourly pay, 4,369 FMCSA CDL schools, researched school tuition/WIOA funding, carrier-paid CDL training, and 165 CDL permit practice questions directly with zero authentication:
 
 - **Streamable HTTP Endpoint:** `https://cdljobs.now/api/mcp`
 - **Official MCP Registry:** `now.cdljobs/mcp`
