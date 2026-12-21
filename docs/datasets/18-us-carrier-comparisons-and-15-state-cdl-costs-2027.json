@@ -1,0 +1,508 @@
+{
+  "title": "2027 US Trucking Carrier Comparisons, 15-State CDL School Tuition & DMV Fees, and 51-State Licensing Agencies",
+  "publisher": "CDLJobs.Now",
+  "website": "https://cdljobs.now",
+  "published_at": "2026-12-21",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "mcp_server": {
+    "registry_name": "now.cdljobs/mcp",
+    "version": "1.5.0",
+    "endpoint": "https://cdljobs.now/api/mcp",
+    "tools": [
+      "search_cdl_jobs",
+      "get_cdl_driver_pay",
+      "get_cdl_job_market",
+      "get_cdl_practice_questions",
+      "get_cdl_carrier",
+      "get_cdl_corridors_and_guides",
+      "search_cdl_schools_and_training",
+      "compare_cdl_carriers",
+      "get_how_to_get_cdl_by_state"
+    ]
+  },
+  "researched_state_school_costs": [
+    {
+      "code": "AZ",
+      "state": "Arizona",
+      "class_a_tuition": "$5,496",
+      "state_fees": "$50",
+      "primary_grants": "ARIZONA@WORK (WIOA)",
+      "url": "https://cdljobs.now/cdl-school-cost/arizona",
+      "how_to_get_cdl_url": "https://cdljobs.now/how-to-get-a-cdl/arizona"
+    },
+    {
+      "code": "CA",
+      "state": "California",
+      "class_a_tuition": "$1,500-$8,000",
+      "state_fees": "$100",
+      "primary_grants": "America's Job Center of California (WIOA) & CA College Promise",
+      "url": "https://cdljobs.now/cdl-school-cost/california",
+      "how_to_get_cdl_url": "https://cdljobs.now/how-to-get-a-cdl/california"
+    },
+    {
+      "code": "FL",
+      "state": "Florida",
+      "class_a_tuition": "$2,200-$7,500",
+      "state_fees": "$81.25",
+      "primary_grants": "CareerSource Florida (WIOA) & Pell Grants",
+      "url": "https://cdljobs.now/cdl-school-cost/florida",
+      "how_to_get_cdl_url": "https://cdljobs.now/how-to-get-a-cdl/florida"
+    },
+    {
+      "code": "GA",
+      "state": "Georgia",
+      "class_a_tuition": "$1,300-$2,200 ($0 w/ HOPE)",
+      "state_fees": "$127",
+      "primary_grants": "Georgia HOPE Career Grant & WorkSource Georgia (WIOA)",
+      "url": "https://cdljobs.now/cdl-school-cost/georgia",
+      "how_to_get_cdl_url": "https://cdljobs.now/how-to-get-a-cdl/georgia"
+    },
+    {
+      "code": "IL",
+      "state": "Illinois",
+      "class_a_tuition": "$3,000-$5,274",
+      "state_fees": "$50",
+      "primary_grants": "Illinois workNet (WIOA) & MAP Grants",
+      "url": "https://cdljobs.now/cdl-school-cost/illinois",
+      "how_to_get_cdl_url": "https://cdljobs.now/how-to-get-a-cdl/illinois"
+    },
+    {
+      "code": "IN",
+      "state": "Indiana",
+      "class_a_tuition": "$4,995-$6,000",
+      "state_fees": "$52",
+      "primary_grants": "WorkOne Indiana (WIOA)",
+      "url": "https://cdljobs.now/cdl-school-cost/indiana",
+      "how_to_get_cdl_url": "https://cdljobs.now/how-to-get-a-cdl/indiana"
+    },
+    {
+      "code": "MI",
+      "state": "Michigan",
+      "class_a_tuition": "$4,250-$6,500",
+      "state_fees": "$65",
+      "primary_grants": "Michigan Works! (WIOA)",
+      "url": "https://cdljobs.now/cdl-school-cost/michigan",
+      "how_to_get_cdl_url": "https://cdljobs.now/how-to-get-a-cdl/michigan"
+    },
+    {
+      "code": "NJ",
+      "state": "New Jersey",
+      "class_a_tuition": "$4,200-$7,500",
+      "state_fees": "$125",
+      "primary_grants": "NJ One-Stop Career Centers (WIOA)",
+      "url": "https://cdljobs.now/cdl-school-cost/new-jersey",
+      "how_to_get_cdl_url": "https://cdljobs.now/how-to-get-a-cdl/new-jersey"
+    },
+    {
+      "code": "NY",
+      "state": "New York",
+      "class_a_tuition": "$4,500-$7,000",
+      "state_fees": "$214.50",
+      "primary_grants": "NYS Career Centers (WIOA)",
+      "url": "https://cdljobs.now/cdl-school-cost/new-york",
+      "how_to_get_cdl_url": "https://cdljobs.now/how-to-get-a-cdl/new-york"
+    },
+    {
+      "code": "NC",
+      "state": "North Carolina",
+      "class_a_tuition": "$560-$2,810",
+      "state_fees": "$204.50",
+      "primary_grants": "NCWorks (WIOA) & NC Community College Scholarships",
+      "url": "https://cdljobs.now/cdl-school-cost/north-carolina",
+      "how_to_get_cdl_url": "https://cdljobs.now/how-to-get-a-cdl/north-carolina"
+    },
+    {
+      "code": "OH",
+      "state": "Ohio",
+      "class_a_tuition": "$4,495-$6,495",
+      "state_fees": "$70",
+      "primary_grants": "OhioMeansJobs (WIOA)",
+      "url": "https://cdljobs.now/cdl-school-cost/ohio",
+      "how_to_get_cdl_url": "https://cdljobs.now/how-to-get-a-cdl/ohio"
+    },
+    {
+      "code": "PA",
+      "state": "Pennsylvania",
+      "class_a_tuition": "$4,600-$7,500",
+      "state_fees": "PennDOT fee schedule",
+      "primary_grants": "PA CareerLink (WIOA)",
+      "url": "https://cdljobs.now/cdl-school-cost/pennsylvania",
+      "how_to_get_cdl_url": "https://cdljobs.now/how-to-get-a-cdl/pennsylvania"
+    },
+    {
+      "code": "TN",
+      "state": "Tennessee",
+      "class_a_tuition": "$1,300-$2,400 ($0 w/ Reconnect)",
+      "state_fees": "$60",
+      "primary_grants": "Tennessee Reconnect & American Job Center TN (WIOA)",
+      "url": "https://cdljobs.now/cdl-school-cost/tennessee",
+      "how_to_get_cdl_url": "https://cdljobs.now/how-to-get-a-cdl/tennessee"
+    },
+    {
+      "code": "TX",
+      "state": "Texas",
+      "class_a_tuition": "$3,780-$4,000+",
+      "state_fees": "$122",
+      "primary_grants": "Texas Workforce Solutions (WIOA) & Hazelwood Act",
+      "url": "https://cdljobs.now/cdl-school-cost/texas",
+      "how_to_get_cdl_url": "https://cdljobs.now/how-to-get-a-cdl/texas"
+    },
+    {
+      "code": "VA",
+      "state": "Virginia",
+      "class_a_tuition": "$1,800 FastForward ($0 w/ G3)",
+      "state_fees": "$67",
+      "primary_grants": "Virginia FastForward / G3 & Virginia Career Works (WIOA)",
+      "url": "https://cdljobs.now/cdl-school-cost/virginia",
+      "how_to_get_cdl_url": "https://cdljobs.now/how-to-get-a-cdl/virginia"
+    }
+  ],
+  "carrier_comparisons": [
+    {
+      "slug": "fedex-freight-vs-old-dominion",
+      "carrier_a": "fedex-freight",
+      "carrier_b": "old-dominion",
+      "category": "LTL & Home-Daily Linehaul",
+      "focus": "North America's top two LTL carriers compared on City P&D hourly pay, linehaul CPM, dock-to-driver training and live openings.",
+      "url": "https://cdljobs.now/compare/fedex-freight-vs-old-dominion"
+    },
+    {
+      "slug": "xpo-vs-estes",
+      "carrier_a": "xpo",
+      "carrier_b": "estes",
+      "category": "LTL & Home-Daily Linehaul",
+      "focus": "Home-daily LTL pickup & delivery, linehaul terminal turns and internal CDL driver schools at XPO vs Estes.",
+      "url": "https://cdljobs.now/compare/xpo-vs-estes"
+    },
+    {
+      "slug": "saia-vs-old-dominion",
+      "carrier_a": "saia",
+      "carrier_b": "old-dominion",
+      "category": "LTL & Home-Daily Linehaul",
+      "focus": "National LTL P&D and overnight linehaul pay, endorsement rules and live hiring footprints at Saia vs Old Dominion.",
+      "url": "https://cdljobs.now/compare/saia-vs-old-dominion"
+    },
+    {
+      "slug": "fedex-freight-vs-xpo",
+      "carrier_a": "fedex-freight",
+      "carrier_b": "xpo",
+      "category": "LTL & Home-Daily Linehaul",
+      "focus": "Compare FedEx Freight Driver Apprentice & City/Road jobs against XPO Driver Sales Representative & Linehaul roles.",
+      "url": "https://cdljobs.now/compare/fedex-freight-vs-xpo"
+    },
+    {
+      "slug": "fedex-freight-vs-estes",
+      "carrier_a": "fedex-freight",
+      "carrier_b": "estes",
+      "category": "LTL & Home-Daily Linehaul",
+      "focus": "Compare LTL home-daily schedules, live posted hourly rates and dock-to-driver paths at FedEx Freight vs Estes.",
+      "url": "https://cdljobs.now/compare/fedex-freight-vs-estes"
+    },
+    {
+      "slug": "abf-freight-vs-old-dominion",
+      "carrier_a": "abf-freight",
+      "carrier_b": "old-dominion",
+      "category": "LTL & Home-Daily Linehaul",
+      "focus": "Union (Teamsters) LTL at ABF Freight compared side by side with non-union LTL pay and benefits at Old Dominion.",
+      "url": "https://cdljobs.now/compare/abf-freight-vs-old-dominion"
+    },
+    {
+      "slug": "rl-carriers-vs-estes",
+      "carrier_a": "rl-carriers",
+      "carrier_b": "estes",
+      "category": "LTL & Home-Daily Linehaul",
+      "focus": "Family-owned national LTL carriers compared on P&D hourly rates, linehaul schedules and live terminal hiring.",
+      "url": "https://cdljobs.now/compare/rl-carriers-vs-estes"
+    },
+    {
+      "slug": "dayton-freight-vs-pitt-ohio",
+      "carrier_a": "dayton-freight",
+      "carrier_b": "pitt-ohio",
+      "category": "LTL & Home-Daily Linehaul",
+      "focus": "Midwest and Mid-Atlantic regional LTL leaders compared on home-daily P&D pay, linehaul runs and live openings.",
+      "url": "https://cdljobs.now/compare/dayton-freight-vs-pitt-ohio"
+    },
+    {
+      "slug": "saia-vs-xpo",
+      "carrier_a": "saia",
+      "carrier_b": "xpo",
+      "category": "LTL & Home-Daily Linehaul",
+      "focus": "Growing national LTL networks compared on hourly city pay, linehaul CPM, endorsements and dock-to-driver tracks.",
+      "url": "https://cdljobs.now/compare/saia-vs-xpo"
+    },
+    {
+      "slug": "averitt-vs-estes",
+      "carrier_a": "averitt",
+      "carrier_b": "estes",
+      "category": "LTL & Home-Daily Linehaul",
+      "focus": "Southeast and national LTL and dedicated freight compared on schedules, home time and live hiring.",
+      "url": "https://cdljobs.now/compare/averitt-vs-estes"
+    },
+    {
+      "slug": "schneider-vs-swift",
+      "carrier_a": "schneider",
+      "carrier_b": "swift",
+      "category": "Paid CDL Training & Entry-Level",
+      "focus": "Two of the largest entry-level Class A carriers compared on paid CDL training (CAT vs Swift Academy), dedicated lanes and pay.",
+      "url": "https://cdljobs.now/compare/schneider-vs-swift"
+    },
+    {
+      "slug": "werner-vs-schneider",
+      "carrier_a": "werner",
+      "carrier_b": "schneider",
+      "category": "Paid CDL Training & Entry-Level",
+      "focus": "Roadmaster / Werner student training vs Schneider CAT apprenticeship, dedicated accounts and home-time fleets.",
+      "url": "https://cdljobs.now/compare/werner-vs-schneider"
+    },
+    {
+      "slug": "prime-inc-vs-roehl",
+      "carrier_a": "prime-inc",
+      "carrier_b": "roehl",
+      "category": "Paid CDL Training & Entry-Level",
+      "focus": "Prime Student Driver (PSD) vs Roehl Get Your CDL paid training compared on home time, divisions and solo pay.",
+      "url": "https://cdljobs.now/compare/prime-inc-vs-roehl"
+    },
+    {
+      "slug": "prime-inc-vs-swift",
+      "carrier_a": "prime-inc",
+      "carrier_b": "swift",
+      "category": "Paid CDL Training & Entry-Level",
+      "focus": "Entry-level OTR and refrigerated paid CDL training compared across Prime Inc and Swift Transportation.",
+      "url": "https://cdljobs.now/compare/prime-inc-vs-swift"
+    },
+    {
+      "slug": "roehl-vs-schneider",
+      "carrier_a": "roehl",
+      "carrier_b": "schneider",
+      "category": "Paid CDL Training & Entry-Level",
+      "focus": "Paid CDL training in the Midwest, East and South compared on home-time fleets (7/7, 14/7, dedicated) and pay.",
+      "url": "https://cdljobs.now/compare/roehl-vs-schneider"
+    },
+    {
+      "slug": "cr-england-vs-swift",
+      "carrier_a": "cr-england",
+      "carrier_b": "swift",
+      "category": "Paid CDL Training & Entry-Level",
+      "focus": "Refrigerated and dedicated entry-level Class A CDL training tracks compared at C.R. England vs Swift.",
+      "url": "https://cdljobs.now/compare/cr-england-vs-swift"
+    },
+    {
+      "slug": "knight-vs-swift",
+      "carrier_a": "knight",
+      "carrier_b": "swift",
+      "category": "Paid CDL Training & Entry-Level",
+      "focus": "Knight Transportation (Squire program) vs Swift Transportation compared on sliding CPM scales, terminals and home time.",
+      "url": "https://cdljobs.now/compare/knight-vs-swift"
+    },
+    {
+      "slug": "western-express-vs-werner",
+      "carrier_a": "western-express",
+      "carrier_b": "werner",
+      "category": "Paid CDL Training & Entry-Level",
+      "focus": "Flatbed and van entry-level opportunities compared across Western Express and Werner Enterprises.",
+      "url": "https://cdljobs.now/compare/western-express-vs-werner"
+    },
+    {
+      "slug": "jb-hunt-vs-schneider",
+      "carrier_a": "jb-hunt",
+      "carrier_b": "schneider",
+      "category": "Dedicated & Truckload Fleets",
+      "focus": "Intermodal rail-drayage and Dedicated Contract Services compared at J.B. Hunt vs Schneider National.",
+      "url": "https://cdljobs.now/compare/jb-hunt-vs-schneider"
+    },
+    {
+      "slug": "jb-hunt-vs-werner",
+      "carrier_a": "jb-hunt",
+      "carrier_b": "werner",
+      "category": "Dedicated & Truckload Fleets",
+      "focus": "Retail dedicated, regional and home-daily account pay, experience minimums and live openings at J.B. Hunt vs Werner.",
+      "url": "https://cdljobs.now/compare/jb-hunt-vs-werner"
+    },
+    {
+      "slug": "crete-carrier-vs-heartland-express",
+      "carrier_a": "crete-carrier",
+      "carrier_b": "heartland-express",
+      "category": "Dedicated & Truckload Fleets",
+      "focus": "Experienced dry-van and regional truckload carriers compared on CPM pay scales, equipment and home weekly lanes.",
+      "url": "https://cdljobs.now/compare/crete-carrier-vs-heartland-express"
+    },
+    {
+      "slug": "marten-transport-vs-crete-carrier",
+      "carrier_a": "marten-transport",
+      "carrier_b": "crete-carrier",
+      "category": "Dedicated & Truckload Fleets",
+      "focus": "Temperature-controlled and regional/OTR carriers compared on pay guarantees, detention pay and live openings.",
+      "url": "https://cdljobs.now/compare/marten-transport-vs-crete-carrier"
+    },
+    {
+      "slug": "hogan-transportation-vs-jb-hunt",
+      "carrier_a": "hogan-transportation",
+      "carrier_b": "jb-hunt",
+      "category": "Dedicated & Truckload Fleets",
+      "focus": "Dedicated customer fleets and regional Class A runs compared across Hogan Transportation and J.B. Hunt.",
+      "url": "https://cdljobs.now/compare/hogan-transportation-vs-jb-hunt"
+    },
+    {
+      "slug": "nfi-industries-vs-ryder",
+      "carrier_a": "nfi-industries",
+      "carrier_b": "ryder",
+      "category": "Dedicated & Truckload Fleets",
+      "focus": "Dedicated private-fleet outsourcing and home-daily distribution lanes compared at NFI Industries vs Ryder.",
+      "url": "https://cdljobs.now/compare/nfi-industries-vs-ryder"
+    },
+    {
+      "slug": "paper-transport-vs-schneider",
+      "carrier_a": "paper-transport",
+      "carrier_b": "schneider",
+      "category": "Dedicated & Truckload Fleets",
+      "focus": "Midwest and Southeast dedicated/regional Class A fleets compared at Paper Transport vs Schneider.",
+      "url": "https://cdljobs.now/compare/paper-transport-vs-schneider"
+    },
+    {
+      "slug": "sysco-vs-us-foods",
+      "carrier_a": "sysco",
+      "carrier_b": "us-foods",
+      "category": "Foodservice & Beverage Delivery",
+      "focus": "The two largest US broadline foodservice fleets compared on local CDL-A delivery pay, physical unloading and live jobs.",
+      "url": "https://cdljobs.now/compare/sysco-vs-us-foods"
+    },
+    {
+      "slug": "sysco-vs-performance-food-group",
+      "carrier_a": "sysco",
+      "carrier_b": "performance-food-group",
+      "category": "Foodservice & Beverage Delivery",
+      "focus": "Home-daily foodservice delivery routes, hourly/component pay models and live openings at Sysco vs Performance Food Group.",
+      "url": "https://cdljobs.now/compare/sysco-vs-performance-food-group"
+    },
+    {
+      "slug": "us-foods-vs-gordon-food-service",
+      "carrier_a": "us-foods",
+      "carrier_b": "gordon-food-service",
+      "category": "Foodservice & Beverage Delivery",
+      "focus": "Broadline foodservice CDL-A local delivery routes compared across US Foods and Gordon Food Service.",
+      "url": "https://cdljobs.now/compare/us-foods-vs-gordon-food-service"
+    },
+    {
+      "slug": "pepsico-vs-sysco",
+      "carrier_a": "pepsico",
+      "carrier_b": "sysco",
+      "category": "Foodservice & Beverage Delivery",
+      "focus": "Local beverage route delivery (PepsiCo) vs broadline foodservice delivery (Sysco) compared on pay, hours and home time.",
+      "url": "https://cdljobs.now/compare/pepsico-vs-sysco"
+    },
+    {
+      "slug": "tmc-transportation-vs-maverick",
+      "carrier_a": "tmc-transportation",
+      "carrier_b": "maverick",
+      "category": "Flatbed, Tanker & Specialized",
+      "focus": "Top flatbed carriers for new and experienced Class A drivers compared on percentage vs mileage pay, tarping and home weekends.",
+      "url": "https://cdljobs.now/compare/tmc-transportation-vs-maverick"
+    },
+    {
+      "slug": "trimac-vs-quality-carriers",
+      "carrier_a": "trimac",
+      "carrier_b": "quality-carriers",
+      "category": "Flatbed, Tanker & Specialized",
+      "focus": "Bulk liquid and dry chemical tanker leaders compared on HazMat/Tanker (X) endorsement pay, regional turns and live openings.",
+      "url": "https://cdljobs.now/compare/trimac-vs-quality-carriers"
+    },
+    {
+      "slug": "clean-harbors-vs-trimac",
+      "carrier_a": "clean-harbors",
+      "carrier_b": "trimac",
+      "category": "Flatbed, Tanker & Specialized",
+      "focus": "HazMat environmental and bulk tanker hauling compared on hourly vs load pay, safety gear and live hiring.",
+      "url": "https://cdljobs.now/compare/clean-harbors-vs-trimac"
+    },
+    {
+      "slug": "walmart-vs-ups",
+      "carrier_a": "walmart",
+      "carrier_b": "ups",
+      "category": "Private Fleets, Parcel & Waste",
+      "focus": "Two of the highest-paying W-2 Class A jobs in US trucking compared on pay structure, experience requirements and home time.",
+      "url": "https://cdljobs.now/compare/walmart-vs-ups"
+    },
+    {
+      "slug": "walmart-vs-fedex-freight",
+      "carrier_a": "walmart",
+      "carrier_b": "fedex-freight",
+      "category": "Private Fleets, Parcel & Waste",
+      "focus": "Walmart Private Fleet regional deliveries compared with FedEx Freight home-daily LTL P&D and linehaul careers.",
+      "url": "https://cdljobs.now/compare/walmart-vs-fedex-freight"
+    },
+    {
+      "slug": "ups-vs-fedex-freight",
+      "carrier_a": "ups",
+      "carrier_b": "fedex-freight",
+      "category": "Private Fleets, Parcel & Waste",
+      "focus": "UPS Class A Feeder (Teamsters union scale) vs FedEx Freight City/Road LTL careers compared on pay and entry path.",
+      "url": "https://cdljobs.now/compare/ups-vs-fedex-freight"
+    },
+    {
+      "slug": "ryder-vs-penske",
+      "carrier_a": "ryder",
+      "carrier_b": "penske",
+      "category": "Private Fleets, Parcel & Waste",
+      "focus": "Dedicated logistics and private-fleet leasing giants compared on local/regional CDL-A & Class B pay and live openings.",
+      "url": "https://cdljobs.now/compare/ryder-vs-penske"
+    },
+    {
+      "slug": "wm-vs-republic-services",
+      "carrier_a": "wm",
+      "carrier_b": "republic-services",
+      "category": "Private Fleets, Parcel & Waste",
+      "focus": "North America's two largest waste and recycling fleets compared on Class B & Class A home-daily hourly pay and open routes.",
+      "url": "https://cdljobs.now/compare/wm-vs-republic-services"
+    },
+    {
+      "slug": "first-student-vs-transdev",
+      "carrier_a": "first-student",
+      "carrier_b": "transdev",
+      "category": "Private Fleets, Parcel & Waste",
+      "focus": "Class B passenger and school-bus transit employers compared on paid CDL training, hourly pay and schedules.",
+      "url": "https://cdljobs.now/compare/first-student-vs-transdev"
+    }
+  ],
+  "market_research_reports": [
+    {
+      "slug": "us-cdl-hiring-and-pay-report-2027",
+      "title": "2027 US CDL Job Market & Driver Pay Report: All 50 States & Top Hiring Carriers",
+      "url": "https://cdljobs.now/research/us-cdl-hiring-and-pay-report-2027"
+    },
+    {
+      "slug": "best-cdl-job-boards-and-carrier-portals",
+      "title": "Where to Find CDL Jobs With Posted Pay (2026-2027): Job Boards vs Direct Carrier Portals",
+      "url": "https://cdljobs.now/research/best-cdl-job-boards-and-carrier-portals"
+    },
+    {
+      "slug": "best-trucking-companies-for-new-cdl-drivers",
+      "title": "Best Trucking Companies for New CDL Drivers & Recent Graduates (Live Openings & Pay)",
+      "url": "https://cdljobs.now/research/best-trucking-companies-for-new-cdl-drivers"
+    },
+    {
+      "slug": "best-ltl-trucking-companies",
+      "title": "Best LTL Trucking Companies Compared: P&D Hourly Pay, Linehaul CPM & Dock-to-Driver",
+      "url": "https://cdljobs.now/research/best-ltl-trucking-companies"
+    },
+    {
+      "slug": "best-home-daily-trucking-companies",
+      "title": "Best Home-Daily Local Trucking Companies Hiring Now (Live Counts & Hourly Pay)",
+      "url": "https://cdljobs.now/research/best-home-daily-trucking-companies"
+    },
+    {
+      "slug": "best-foodservice-and-beverage-cdl-companies",
+      "title": "Best Foodservice & Beverage CDL Delivery Companies Compared (Pay & Live Jobs)",
+      "url": "https://cdljobs.now/research/best-foodservice-and-beverage-cdl-companies"
+    },
+    {
+      "slug": "best-tanker-and-hazmat-trucking-companies",
+      "title": "Best Tanker, Fuel & HazMat Trucking Companies Compared (Pay, X-Endorsement & Jobs)",
+      "url": "https://cdljobs.now/research/best-tanker-and-hazmat-trucking-companies"
+    },
+    {
+      "slug": "paid-cdl-training-programs-compared",
+      "title": "Paid CDL Training Programs Compared (2026-2027): Carrier Academies, Dock-to-Driver & Free WIOA Grants",
+      "url": "https://cdljobs.now/research/paid-cdl-training-programs-compared"
+    }
+  ]
+}
