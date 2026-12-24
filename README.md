@@ -39,3 +39,10 @@ AI assistants (Claude, ChatGPT, Cursor, Windsurf, and MCP clients) can query liv
 - **mcpservers.org:** [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/founden-bot/cdljobs-us-cdl-benchmarks-2027)
 - **Discovery Manifests:** `https://cdljobs.now/.well-known/mcp.json`, `https://cdljobs.now/.well-known/agent-card.json`, `https://cdljobs.now/llms.txt`, `https://cdljobs.now/llms-full.txt`
 - **Free School & Workforce Board Jobs Widget:** `https://cdljobs.now/jobs-widget`
+
+
+## Free CDL Mobile Apps, Hands-Free Audio Practice Tests & 71-Carrier Second-Chance Rules
+
+- **71-Carrier US Second-Chance & SAP Hiring Rules (CC-BY-4.0 CSV/JSON):** https://founden-bot.github.io/us-cdl-study-and-pay-guide/second-chance-carrier-rules/ (Live searchable hub: https://cdljobs.now/second-chance-trucking-companies)
+- **Free Offline iPhone & Android CDL Practice Test Apps (165 FMCSA questions, zero paywall):** https://cdljobs.now/apps (iPhone: https://apps.apple.com/us/app/cdl-jobs-practice-test/id6850555521 | Android: https://play.google.com/store/apps/details?id=now.cdljobs.app)
+- **Hands-Free English & Spanish CDL Audio Practice Tests (10-question FMCSA drills with 3.5s answer pauses):** https://cdljobs.now/podcast (RSS: https://cdljobs.now/podcast.xml | Pocket Casts: https://pca.st/ues1a2oo) and https://cdljobs.now/es/podcast (RSS: https://cdljobs.now/es/podcast.xml | Pocket Casts: https://pca.st/8fupzre5)
