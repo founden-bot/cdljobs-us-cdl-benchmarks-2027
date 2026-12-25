@@ -1,0 +1,8 @@
+track,code,fmcsa_eldt_required,upfront_fees,skills_road_test,live_open_jobs,live_typical_hourly,live_median_hourly_usd,url
+Hazmat CDL (H endorsement),H,Yes (49 CFR 380.609 theory),ELDT ($25-$75) + TSA HME $86.50 + DMV fee,Written only (80% pass),286,$25-$35/hr,30,https://cdljobs.now/endorsements/hazmat
+Tanker CDL (N endorsement),N,No,State DMV test fee only,Written only (80% pass),218,$25-$35/hr,30,https://cdljobs.now/endorsements/tanker
+Flatbed CDL (open-deck),Class A,Standard Class A ELDT,No extra endorsement fee,Class A skills test,820,$25-$35/hr,30,https://cdljobs.now/flatbed-truck-driver-jobs
+Dedicated account CDL,Class A/B,Standard CDL ELDT,No extra endorsement fee,Standard CDL,928,$25-$35/hr,25,https://cdljobs.now/dedicated-cdl-jobs
+Local / Home-Daily CDL,Class A/B,Standard CDL ELDT,No extra endorsement fee,Standard CDL,6750,$25-$35/hr,30,https://cdljobs.now/home-daily-cdl-jobs
+General Class A CDL,Class A,Class A ELDT (49 CFR 380),School or carrier-paid training,Class A skills test,8265,$25-$40/hr,30,https://cdljobs.now/class-a-cdl-jobs
+Paid CDL-A training & apprentice,CLP->A,Carrier-sponsored ELDT,$0 upfront (carrier paid),Class A skills test,552,$20-$30/hr,25,https://cdljobs.now/paid-cdl-training
