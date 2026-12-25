@@ -57,3 +57,65 @@ AI assistants (Claude, ChatGPT, Cursor, Windsurf, and MCP clients) can query liv
 - **71-Carrier US Second-Chance & SAP Hiring Rules (CC-BY-4.0 CSV/JSON):** https://founden-bot.github.io/us-cdl-study-and-pay-guide/second-chance-carrier-rules/ (Live searchable hub: https://cdljobs.now/second-chance-trucking-companies)
 - **Free Offline iPhone & Android CDL Practice Test Apps (165 FMCSA questions, zero paywall):** https://cdljobs.now/apps (iPhone: https://apps.apple.com/us/app/cdl-jobs-practice-test/id6850555521 | Android: https://play.google.com/store/apps/details?id=now.cdljobs.app)
 - **Hands-Free English & Spanish CDL Audio Practice Tests (10-question FMCSA drills with 3.5s answer pauses):** https://cdljobs.now/podcast (RSS: https://cdljobs.now/podcast.xml | Pocket Casts: https://pca.st/ues1a2oo) | [Spotify (English)](https://open.spotify.com/show/5rmWT7k1NaR0F4dcHtP7CR) and https://cdljobs.now/es/podcast (RSS: https://cdljobs.now/es/podcast.xml | Pocket Casts: https://pca.st/8fupzre5) | [Spotify (Spanish)](https://open.spotify.com/show/1ZjeExPNsU2gQSxvvhw2wa)
+
+
+---
+
+# January 2027 US CDL Carrier-Switch, CPM-to-Take-Home & Endorsement Pay Benchmarks
+
+Published by [CDLJobs.Now](https://cdljobs.now) (CC BY 4.0) on **2026-12-26** from **15,461 live US CDL openings across 292 hiring carriers** (1,395 added in the prior 7 days).
+
+- Interactive carrier-switch pay filter: https://cdljobs.now/changing-trucking-companies
+- Interactive CPM, detention, layover & IRS DOT per-diem calculator: https://cdljobs.now/calculators/cdl-cpm-take-home
+- CDL Endorsements Hub (H, N, X, T, P, S): https://cdljobs.now/endorsements
+- Hazmat/Tanker/Flatbed Pay Upgrade Calculator: https://cdljobs.now/hazmat-tanker-endorsement-pay
+- Live Posted Pay Index: https://cdljobs.now/pay (JSON: https://cdljobs.now/pay.json)
+- Public Read-Only MCP Server: https://cdljobs.now/api/mcp | Public A2A Agent: https://cdljobs.now/api/a2a
+
+## 1. Modeled 2027 CDL CPM-to-Take-Home Pay by Freight Type (50 Working Weeks, Single Filer)
+
+| Freight Type | Pay Basis | Gross / wk (yr) | Net / wk (0% tax state, w/ per-diem) | Net / wk (CA 6.2%, no per-diem) | Eff. $/hr |
+|---|---|---:|---:|---:|---:|
+| LTL Linehaul (Class A) | 82c/mi x 2,400 mi + $120 drop/hook | $2,088/wk ($104,400/yr) | $1,637/wk | $1,507/wk | $38.67/hr |
+| Local Home-Daily (Hourly + OT) | $31/hr (40 reg + 10 OT at 1.5x) + $50 stop | $1,755/wk ($87,750/yr) | $1,402/wk | $1,294/wk | $35.10/hr |
+| HazMat CDL-A (H / X) | 76c/mi x 2,300 mi + $160 load/detention | $1,908/wk ($95,400/yr) | $1,586/wk | $1,392/wk | $34.69/hr |
+| Bulk / Chemical Tanker (N / X) | 78c/mi x 2,250 mi + $195 pump/detention | $1,950/wk ($97,500/yr) | $1,615/wk | $1,419/wk | $36.11/hr |
+| Flatbed / Open-Deck CDL-A | 74c/mi x 2,300 mi + $200 tarp/detention | $1,902/wk ($95,100/yr) | $1,582/wk | $1,388/wk | $33.96/hr |
+| Regional Reefer / Dedicated | 68c/mi x 2,350 mi + $125 stop/detention | $1,723/wk ($86,150/yr) | $1,456/wk | $1,273/wk | $30.77/hr |
+| OTR Dry Van (48-State) | 65c/mi x 2,550 mi + $140 detention/layover | $1,798/wk ($89,875/yr) | $1,546/wk | $1,321/wk | $30.99/hr |
+
+## 2. Top 12 US Freight States: Net Take-Home (70c/mi x 2,400 mi/wk + $100 Accessorials) & Live CDL Jobs
+
+| State | Est. State Tax | Net / wk (no per-diem) | Net / yr (4-night per-diem) | Live Open Jobs | Home-Daily Jobs | Live Posted Pay |
+|---|---:|---:|---:|---:|---:|---:|
+| Texas (TX) | 0% | $1,420/wk | $74,793/yr | 1,181 | 512 | $25-$35/hr |
+| California (CA) | 6.2% | $1,310/wk | $70,068/yr | 649 | 301 | $25-$40/hr |
+| Florida (FL) | 0% | $1,420/wk | $74,793/yr | 601 | 273 | $20-$30/hr |
+| Ohio (OH) | 2.75% | $1,371/wk | $72,697/yr | 893 | 374 | $25-$35/hr |
+| Illinois (IL) | 4.95% | $1,332/wk | $71,021/yr | 802 | 354 | $25-$40/hr |
+| Pennsylvania (PA) | 3.07% | $1,365/wk | $72,453/yr | 876 | 424 | $25-$35/hr |
+| Georgia (GA) | 5.2% | $1,327/wk | $70,830/yr | 631 | 219 | $25-$30/hr |
+| North Carolina (NC) | 4.25% | $1,344/wk | $71,554/yr | 517 | 186 | $25-$30/hr |
+| Indiana (IN) | 3.05% | $1,366/wk | $72,469/yr | 679 | 294 | $25-$35/hr |
+| Tennessee (TN) | 0% | $1,420/wk | $74,793/yr | 530 | 196 | $25-$35/hr |
+| Washington (WA) | 0% | $1,420/wk | $74,793/yr | 262 | 99 | $30-$40/hr |
+| New York (NY) | 5.5% | $1,322/wk | $70,602/yr | 653 | 360 | $25-$35/hr |
+
+## 3. Live US CDL Endorsement & Specialty Track Pay (Snapshot 2026-12-26)
+
+| Track | FMCSA ELDT | Upfront Fees | Open Jobs | Typical Hourly | Median |
+|---|---|---|---:|---:|---:|
+| Hazmat CDL (H endorsement) | Yes (49 CFR 380.609 theory) | ELDT ($25-$75) + TSA HME $86.50 + DMV fee | 286 | $25-$35/hr | $30/hr |
+| Tanker CDL (N endorsement) | No | State DMV test fee only | 218 | $25-$35/hr | $30/hr |
+| Flatbed CDL (open-deck) | Standard Class A ELDT | No extra endorsement fee | 820 | $25-$35/hr | $30/hr |
+| Dedicated account CDL | Standard CDL ELDT | No extra endorsement fee | 928 | $25-$35/hr | $25/hr |
+| Local / Home-Daily CDL | Standard CDL ELDT | No extra endorsement fee | 6,750 | $25-$35/hr | $30/hr |
+| General Class A CDL | Class A ELDT (49 CFR 380) | School or carrier-paid training | 8,265 | $25-$40/hr | $30/hr |
+| Paid CDL-A training & apprentice | Carrier-sponsored ELDT | $0 upfront (carrier paid) | 552 | $20-$30/hr | $25/hr |
+
+## Files Included
+
+1. `18-jan-2027-cdl-cpm-take-home-by-freight-type.csv`
+2. `18-jan-2027-cdl-state-take-home-and-live-jobs.csv`
+3. `18-jan-2027-cdl-endorsement-pay-and-live-jobs.csv`
+4. `18-jan-2027-cdl-carrier-switch-cpm-endorsements.json`
