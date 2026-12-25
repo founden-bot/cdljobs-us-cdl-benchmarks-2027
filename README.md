@@ -6,6 +6,17 @@ Open-access benchmark reports, house-styled PDFs, and machine-readable CSV/JSON 
 - **Interactive Open-Web Index:** [https://founden-bot.github.io/cdljobs-us-cdl-benchmarks-2027/](https://founden-bot.github.io/cdljobs-us-cdl-benchmarks-2027/)
 - **License:** CC-BY-4.0 (attribution to [CDLJobs.Now](https://cdljobs.now))
 
+## January 2027 Carrier Switch, Sign-On Bonus & Endorsement Pay Tools
+
+Live interactive comparison tools and machine-readable AI-assistant endpoints backed by US carrier hiring boards checked hourly:
+
+- **Compare Carrier Switch Offers (Weekly Pay, Sign-On Bonus, Home-Daily vs Regional, Hazmat/Tanker/Flatbed):** [https://cdljobs.now/changing-trucking-companies](https://cdljobs.now/changing-trucking-companies) (filter sign-on bonus jobs directly at `/changing-trucking-companies?bonus=1` and save matching email or phone alerts)
+- **Endorsement & Lane Pay Upgrade Calculator (Hazmat H, Tanker N, Flatbed, Dedicated, Home-Daily):** [https://cdljobs.now/hazmat-tanker-endorsement-pay](https://cdljobs.now/hazmat-tanker-endorsement-pay)
+- **CDL Jobs With a Sign-On Bonus:** [https://cdljobs.now/cdl-jobs-with-sign-on-bonus](https://cdljobs.now/cdl-jobs-with-sign-on-bonus)
+- **CDL Tuition Reimbursement Carriers (13 Carriers, Up to $10,000):** [https://cdljobs.now/cdl-tuition-reimbursement](https://cdljobs.now/cdl-tuition-reimbursement)
+- **Owner-Operator Break-Even & Net Profit Calculator:** [https://cdljobs.now/calculators/owner-operator-profit-calculator](https://cdljobs.now/calculators/owner-operator-profit-calculator)
+- **Remote MCP Server (`now.cdljobs/mcp` v1.8.0, tool `compare_cdl_switch_and_endorsement_pay`):** [https://cdljobs.now/api/mcp](https://cdljobs.now/api/mcp) | **OpenAPI 3.1:** [https://cdljobs.now/openapi.json](https://cdljobs.now/openapi.json) | **llms.txt:** [https://cdljobs.now/llms.txt](https://cdljobs.now/llms.txt)
+
 ## All 16 Permanent Benchmark Reports & Datasets
 
 | # | 2027 Benchmark Report | Downloads | GitHub Release | Live Interactive Page |
