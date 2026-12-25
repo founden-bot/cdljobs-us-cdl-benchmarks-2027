@@ -1,0 +1,13 @@
+state_code,state_name,est_state_tax_pct,benchmark_gross_weekly_usd,benchmark_net_weekly_no_per_diem_usd,benchmark_net_annual_no_per_diem_usd,benchmark_net_annual_with_4night_per_diem_usd,live_open_cdl_jobs,live_home_daily_jobs,live_posted_hourly_band,live_home_daily_hourly_band,state_jobs_url
+TX,Texas,0,1780,1420,70998,74793,1181,512,$25-$35/hr,$25-$30/hr,https://cdljobs.now/cdl-jobs/texas
+CA,California,6.2,1780,1310,65480,70068,649,301,$25-$40/hr,$25-$40/hr,https://cdljobs.now/cdl-jobs/california
+FL,Florida,0,1780,1420,70998,74793,601,273,$20-$30/hr,$20-$30/hr,https://cdljobs.now/cdl-jobs/florida
+OH,Ohio,2.75,1780,1371,68550,72697,893,374,$25-$35/hr,$25-$35/hr,https://cdljobs.now/cdl-jobs/ohio
+IL,Illinois,4.95,1780,1332,66592,71021,802,354,$25-$40/hr,$25-$40/hr,https://cdljobs.now/cdl-jobs/illinois
+PA,Pennsylvania,3.07,1780,1365,68265,72453,876,424,$25-$35/hr,$25-$35/hr,https://cdljobs.now/cdl-jobs/pennsylvania
+GA,Georgia,5.2,1780,1327,66370,70830,631,219,$25-$30/hr,$25-$30/hr,https://cdljobs.now/cdl-jobs/georgia
+NC,North Carolina,4.25,1780,1344,67215,71554,517,186,$25-$30/hr,$20-$30/hr,https://cdljobs.now/cdl-jobs/north-carolina
+IN,Indiana,3.05,1780,1366,68283,72469,679,294,$25-$35/hr,$25-$35/hr,https://cdljobs.now/cdl-jobs/indiana
+TN,Tennessee,0,1780,1420,70998,74793,530,196,$25-$35/hr,$25-$35/hr,https://cdljobs.now/cdl-jobs/tennessee
+WA,Washington,0,1780,1420,70998,74793,262,99,$30-$40/hr,$30-$40/hr,https://cdljobs.now/cdl-jobs/washington
+NY,New York,5.5,1780,1322,66103,70602,653,360,$25-$35/hr,$25-$35/hr,https://cdljobs.now/cdl-jobs/new-york
