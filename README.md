@@ -133,3 +133,11 @@ Published by [CDLJobs.Now](https://cdljobs.now) (CC BY 4.0) on **2026-12-26** fr
 - **Web Report:** https://founden-bot.github.io/cdljobs-us-cdl-benchmarks-2027/reports/21-jan-2027-bonus-hazmat-tanker-training-carrier-matrix.html
 - **Zenodo Permanent DOI (CC BY 4.0):** https://zenodo.org/records/25651898 (`10.5281/zenodo.25651898`)
 - **Data Files:** [`data/21-jan-2027-bonus-hazmat-tanker-training-carriers.csv`](./data/21-jan-2027-bonus-hazmat-tanker-training-carriers.csv) | [`data/21-jan-2027-bonus-hazmat-tanker-training-carriers.json`](./data/21-jan-2027-bonus-hazmat-tanker-training-carriers.json)
+
+## Live AI Assistant Integration (MCP v1.8.0 & Bilingual A2A)
+
+- **AI Integration Guide (HTML):** https://founden-bot.github.io/cdljobs-us-cdl-benchmarks-2027/ai-agent-integration.html
+- **Machine-Readable Quickstart JSON:** https://founden-bot.github.io/cdljobs-us-cdl-benchmarks-2027/mcp-a2a-quickstart.json
+- **MCP Server (Streamable HTTP, 11 tools):** `https://cdljobs.now/api/mcp` (Official MCP Registry `now.cdljobs/mcp` v1.8.0 | [mcp.tc](https://mcp.tc/i/cdljobs-now) | [Glama](https://glama.ai/mcp/connectors/now.cdljobs/mcp) | [Open PR #5092](https://github.com/jaw9c/awesome-remote-mcp-servers/pull/5092))
+- **Bilingual A2A Agent (EN + ES, 5 skills, Grade A):** `https://cdljobs.now/api/a2a` ([Agent Card](https://cdljobs.now/.well-known/agent-card.json) | [Agenstry](https://agenstry.com/agents/cdljobs.now) | [a2a.directory](https://a2a.directory/agents/cdljobs-now-cdl-truck-driving-jobs-agent))
+- **OpenAPI 3.1 Spec:** `https://cdljobs.now/openapi.json`
