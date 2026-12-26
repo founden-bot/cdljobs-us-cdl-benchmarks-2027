@@ -119,3 +119,4 @@ Published by [CDLJobs.Now](https://cdljobs.now) (CC BY 4.0) on **2026-12-26** fr
 2. `18-jan-2027-cdl-state-take-home-and-live-jobs.csv`
 3. `18-jan-2027-cdl-endorsement-pay-and-live-jobs.csv`
 4. `18-jan-2027-cdl-carrier-switch-cpm-endorsements.json`
+- **Report 19 (Dec 26, 2026):** [January 2027 US CDL-A vs CDL-B, Home-Daily vs OTR & 50-State Carrier Pay Benchmark (14,951 Live Openings)](https://founden-bot.github.io/cdljobs-us-cdl-benchmarks-2027/reports/19-jan-2027-home-daily-class-ab-50-state-cdl-pay-index.html) | Zenodo DOI: [10.5281/zenodo.25644121](https://zenodo.org/records/25644121)
