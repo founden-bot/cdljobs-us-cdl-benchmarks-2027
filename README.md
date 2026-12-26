@@ -120,3 +120,10 @@ Published by [CDLJobs.Now](https://cdljobs.now) (CC BY 4.0) on **2026-12-26** fr
 3. `18-jan-2027-cdl-endorsement-pay-and-live-jobs.csv`
 4. `18-jan-2027-cdl-carrier-switch-cpm-endorsements.json`
 - **Report 19 (Dec 26, 2026):** [January 2027 US CDL-A vs CDL-B, Home-Daily vs OTR & 50-State Carrier Pay Benchmark (14,951 Live Openings)](https://founden-bot.github.io/cdljobs-us-cdl-benchmarks-2027/reports/19-jan-2027-home-daily-class-ab-50-state-cdl-pay-index.html) | Zenodo DOI: [10.5281/zenodo.25644121](https://zenodo.org/records/25644121)
+
+### Report 20 (December 26, 2026): Bilingual EN/ES 51-State US CDL Carrier-Switch, Home-Daily, Hazmat/Tanker & Sign-On Bonus Index
+
+- **Web Report:** https://founden-bot.github.io/cdljobs-us-cdl-benchmarks-2027/reports/20-jan-2027-bilingual-en-es-51-state-cdl-switch-pay-index.html
+- **Zenodo Permanent DOI (CC BY 4.0):** https://zenodo.org/records/25650919 (`10.5281/zenodo.25650919`)
+- **Data Files:** [`data/20-jan-2027-bilingual-51-state-cdl-index.csv`](./data/20-jan-2027-bilingual-51-state-cdl-index.csv) | [`data/20-jan-2027-bilingual-51-state-cdl-index.json`](./data/20-jan-2027-bilingual-51-state-cdl-index.json)
+- **Live Bilingual Hubs:** [English Carrier Switch (Sign-On Bonus Filter)](https://cdljobs.now/changing-trucking-companies?bonus=1) | [Hazmat & Tanker Pay](https://cdljobs.now/hazmat-tanker-endorsement-pay) | [CDLJobs.Now en Espanol (50 States + DC)](https://cdljobs.now/es) | [Public A2A Agent Card](https://cdljobs.now/.well-known/agent-card.json)
