@@ -1,0 +1,52 @@
+state_code,state_name,open_cdl_jobs,pay_stated_jobs,pay_transparency_pct,median_hourly_usd,hourly_sample_n,home_daily_jobs,class_b_jobs,url
+TX,Texas,1138,633,55.6,26.95,234,56,210,https://cdljobs.now/cdl-jobs/texas
+OH,Ohio,848,666,78.5,28,227,84,79,https://cdljobs.now/cdl-jobs/ohio
+PA,Pennsylvania,835,647,77.5,28.6,239,88,113,https://cdljobs.now/cdl-jobs/pennsylvania
+IL,Illinois,757,674,89,28,339,73,135,https://cdljobs.now/cdl-jobs/illinois
+IN,Indiana,630,470,74.6,29.63,106,85,57,https://cdljobs.now/cdl-jobs/indiana
+CA,California,625,566,90.6,30,330,56,90,https://cdljobs.now/cdl-jobs/california
+NY,New York,612,575,94,29,351,81,150,https://cdljobs.now/cdl-jobs/new-york
+GA,Georgia,584,390,66.8,25.5,108,66,58,https://cdljobs.now/cdl-jobs/georgia
+FL,Florida,560,333,59.5,25.6,136,37,94,https://cdljobs.now/cdl-jobs/florida
+WI,Wisconsin,500,401,80.2,28,159,78,59,https://cdljobs.now/cdl-jobs/wisconsin
+TN,Tennessee,484,384,79.3,26.97,126,53,56,https://cdljobs.now/cdl-jobs/tennessee
+NC,North Carolina,472,276,58.5,26,79,28,72,https://cdljobs.now/cdl-jobs/north-carolina
+MO,Missouri,457,324,70.9,24,137,36,107,https://cdljobs.now/cdl-jobs/missouri
+VA,Virginia,454,362,79.7,28,162,40,73,https://cdljobs.now/cdl-jobs/virginia
+MI,Michigan,442,293,66.3,26.46,94,35,69,https://cdljobs.now/cdl-jobs/michigan
+MN,Minnesota,361,288,79.8,29,153,39,58,https://cdljobs.now/cdl-jobs/minnesota
+KY,Kentucky,353,269,76.2,28,68,33,24,https://cdljobs.now/cdl-jobs/kentucky
+SC,South Carolina,320,190,59.4,27,51,25,55,https://cdljobs.now/cdl-jobs/south-carolina
+IA,Iowa,299,219,73.2,26.5,78,31,37,https://cdljobs.now/cdl-jobs/iowa
+NJ,New Jersey,294,258,87.8,30,139,29,60,https://cdljobs.now/cdl-jobs/new-jersey
+AL,Alabama,292,202,69.2,26.3,63,22,23,https://cdljobs.now/cdl-jobs/alabama
+MD,Maryland,287,238,82.9,29.7,106,24,56,https://cdljobs.now/cdl-jobs/maryland
+CO,Colorado,279,242,86.7,28,137,20,32,https://cdljobs.now/cdl-jobs/colorado
+MA,Massachusetts,266,238,89.5,31.5,123,19,68,https://cdljobs.now/cdl-jobs/massachusetts
+LA,Louisiana,242,143,59.1,25,51,14,39,https://cdljobs.now/cdl-jobs/louisiana
+KS,Kansas,239,177,74.1,24,62,18,46,https://cdljobs.now/cdl-jobs/kansas
+WA,Washington,235,209,88.9,30.99,106,18,30,https://cdljobs.now/cdl-jobs/washington
+AZ,Arizona,226,171,75.7,27,58,18,30,https://cdljobs.now/cdl-jobs/arizona
+CT,Connecticut,208,184,88.5,27.56,82,13,54,https://cdljobs.now/cdl-jobs/connecticut
+OR,Oregon,207,164,79.2,30.49,76,10,47,https://cdljobs.now/cdl-jobs/oregon
+OK,Oklahoma,196,120,61.2,27.05,32,9,18,https://cdljobs.now/cdl-jobs/oklahoma
+AR,Arkansas,191,140,73.3,25,19,10,10,https://cdljobs.now/cdl-jobs/arkansas
+NE,Nebraska,168,139,82.7,25.5,55,7,26,https://cdljobs.now/cdl-jobs/nebraska
+MS,Mississippi,166,115,69.3,23,19,6,13,https://cdljobs.now/cdl-jobs/mississippi
+UT,Utah,142,97,68.3,28.45,22,8,6,https://cdljobs.now/cdl-jobs/utah
+WV,West Virginia,125,84,67.2,26.79,19,4,11,https://cdljobs.now/cdl-jobs/west-virginia
+NV,Nevada,124,106,85.5,29.95,40,8,5,https://cdljobs.now/cdl-jobs/nevada
+ID,Idaho,116,75,64.7,26.4,35,6,27,https://cdljobs.now/cdl-jobs/idaho
+ND,North Dakota,99,56,56.6,29.6,27,9,8,https://cdljobs.now/cdl-jobs/north-dakota
+NH,New Hampshire,94,79,84,28,42,2,25,https://cdljobs.now/cdl-jobs/new-hampshire
+SD,South Dakota,88,60,68.2,29.25,20,3,7,https://cdljobs.now/cdl-jobs/south-dakota
+NM,New Mexico,79,55,69.6,27.26,21,4,3,https://cdljobs.now/cdl-jobs/new-mexico
+ME,Maine,75,66,88,28,31,3,10,https://cdljobs.now/cdl-jobs/maine
+MT,Montana,68,50,73.5,30.21,29,4,10,https://cdljobs.now/cdl-jobs/montana
+DE,Delaware,65,54,83.1,28,11,3,6,https://cdljobs.now/cdl-jobs/delaware
+VT,Vermont,60,56,93.3,32,21,4,6,https://cdljobs.now/cdl-jobs/vermont
+AK,Alaska,57,37,64.9,28,31,0,18,https://cdljobs.now/cdl-jobs/alaska
+WY,Wyoming,54,40,74.1,32.11,13,3,2,https://cdljobs.now/cdl-jobs/wyoming
+RI,Rhode Island,46,42,91.3,31.13,15,0,13,https://cdljobs.now/cdl-jobs/rhode-island
+DC,District of Columbia,31,27,87.1,28,3,0,3,https://cdljobs.now/cdl-jobs/district-of-columbia
+HI,Hawaii,28,27,96.4,32,27,1,13,https://cdljobs.now/cdl-jobs/hawaii
