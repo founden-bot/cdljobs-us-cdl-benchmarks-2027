@@ -127,3 +127,8 @@ Published by [CDLJobs.Now](https://cdljobs.now) (CC BY 4.0) on **2026-12-26** fr
 - **Zenodo Permanent DOI (CC BY 4.0):** https://zenodo.org/records/25650919 (`10.5281/zenodo.25650919`)
 - **Data Files:** [`data/20-jan-2027-bilingual-51-state-cdl-index.csv`](./data/20-jan-2027-bilingual-51-state-cdl-index.csv) | [`data/20-jan-2027-bilingual-51-state-cdl-index.json`](./data/20-jan-2027-bilingual-51-state-cdl-index.json)
 - **Live Bilingual Hubs:** [English Carrier Switch (Sign-On Bonus Filter)](https://cdljobs.now/changing-trucking-companies?bonus=1) | [Hazmat & Tanker Pay](https://cdljobs.now/hazmat-tanker-endorsement-pay) | [CDLJobs.Now en Espanol (50 States + DC)](https://cdljobs.now/es) | [Public A2A Agent Card](https://cdljobs.now/.well-known/agent-card.json)
+
+### Report 21 (December 26, 2026): January 2027 US CDL Carrier Matrix (Sign-On Bonuses, Hazmat, Tanker, Flatbed & Paid Training)
+
+- **Web Report:** https://founden-bot.github.io/cdljobs-us-cdl-benchmarks-2027/reports/21-jan-2027-bonus-hazmat-tanker-training-carrier-matrix.html
+- **Data Files:** [`data/21-jan-2027-bonus-hazmat-tanker-training-carriers.csv`](./data/21-jan-2027-bonus-hazmat-tanker-training-carriers.csv) | [`data/21-jan-2027-bonus-hazmat-tanker-training-carriers.json`](./data/21-jan-2027-bonus-hazmat-tanker-training-carriers.json)
