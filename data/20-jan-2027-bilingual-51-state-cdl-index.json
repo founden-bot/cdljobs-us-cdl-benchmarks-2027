@@ -1,0 +1,535 @@
+{
+  "dataset_id": "20-jan-2027-bilingual-51-state-cdl-index",
+  "snapshot_date_utc": "2026-12-26",
+  "source": "https://cdljobs.now/api/v1/jobs",
+  "license": "CC-BY-4.0",
+  "publisher": "CDLJobs.Now (O-mega Enterprise, Inc.)",
+  "national_totals": {
+    "total_open_jobs": 15023,
+    "local_home_daily": 4471,
+    "class_b": 2241,
+    "regional": 1716,
+    "otr": 1424,
+    "sign_on_bonus": 1071,
+    "dedicated": 765,
+    "flatbed": 596,
+    "paid_cdl_training": 555,
+    "owner_operator": 538,
+    "hazmat": 291,
+    "tanker": 219,
+    "team": 206
+  },
+  "states_count": 51,
+  "states": [
+    {
+      "state_code": "TX",
+      "state_name": "Texas",
+      "state_slug": "texas",
+      "total_open_cdl_jobs": 1176,
+      "home_daily_local_jobs": 306,
+      "en_jobs_url": "https://cdljobs.now/cdl-jobs/texas",
+      "es_jobs_url": "https://cdljobs.now/es/trabajos-cdl/texas",
+      "es_license_url": "https://cdljobs.now/es/como-sacar-licencia-cdl/texas"
+    },
+    {
+      "state_code": "OH",
+      "state_name": "Ohio",
+      "state_slug": "ohio",
+      "total_open_cdl_jobs": 894,
+      "home_daily_local_jobs": 294,
+      "en_jobs_url": "https://cdljobs.now/cdl-jobs/ohio",
+      "es_jobs_url": "https://cdljobs.now/es/trabajos-cdl/ohio",
+      "es_license_url": "https://cdljobs.now/es/como-sacar-licencia-cdl/ohio"
+    },
+    {
+      "state_code": "PA",
+      "state_name": "Pennsylvania",
+      "state_slug": "pennsylvania",
+      "total_open_cdl_jobs": 867,
+      "home_daily_local_jobs": 311,
+      "en_jobs_url": "https://cdljobs.now/cdl-jobs/pennsylvania",
+      "es_jobs_url": "https://cdljobs.now/es/trabajos-cdl/pennsylvania",
+      "es_license_url": "https://cdljobs.now/es/como-sacar-licencia-cdl/pennsylvania"
+    },
+    {
+      "state_code": "IL",
+      "state_name": "Illinois",
+      "state_slug": "illinois",
+      "total_open_cdl_jobs": 807,
+      "home_daily_local_jobs": 224,
+      "en_jobs_url": "https://cdljobs.now/cdl-jobs/illinois",
+      "es_jobs_url": "https://cdljobs.now/es/trabajos-cdl/illinois",
+      "es_license_url": "https://cdljobs.now/es/como-sacar-licencia-cdl/illinois"
+    },
+    {
+      "state_code": "IN",
+      "state_name": "Indiana",
+      "state_slug": "indiana",
+      "total_open_cdl_jobs": 676,
+      "home_daily_local_jobs": 240,
+      "en_jobs_url": "https://cdljobs.now/cdl-jobs/indiana",
+      "es_jobs_url": "https://cdljobs.now/es/trabajos-cdl/indiana",
+      "es_license_url": "https://cdljobs.now/es/como-sacar-licencia-cdl/indiana"
+    },
+    {
+      "state_code": "NY",
+      "state_name": "New York",
+      "state_slug": "new-york",
+      "total_open_cdl_jobs": 646,
+      "home_daily_local_jobs": 210,
+      "en_jobs_url": "https://cdljobs.now/cdl-jobs/new-york",
+      "es_jobs_url": "https://cdljobs.now/es/trabajos-cdl/new-york",
+      "es_license_url": "https://cdljobs.now/es/como-sacar-licencia-cdl/new-york"
+    },
+    {
+      "state_code": "CA",
+      "state_name": "California",
+      "state_slug": "california",
+      "total_open_cdl_jobs": 639,
+      "home_daily_local_jobs": 211,
+      "en_jobs_url": "https://cdljobs.now/cdl-jobs/california",
+      "es_jobs_url": "https://cdljobs.now/es/trabajos-cdl/california",
+      "es_license_url": "https://cdljobs.now/es/como-sacar-licencia-cdl/california"
+    },
+    {
+      "state_code": "GA",
+      "state_name": "Georgia",
+      "state_slug": "georgia",
+      "total_open_cdl_jobs": 615,
+      "home_daily_local_jobs": 165,
+      "en_jobs_url": "https://cdljobs.now/cdl-jobs/georgia",
+      "es_jobs_url": "https://cdljobs.now/es/trabajos-cdl/georgia",
+      "es_license_url": "https://cdljobs.now/es/como-sacar-licencia-cdl/georgia"
+    },
+    {
+      "state_code": "FL",
+      "state_name": "Florida",
+      "state_slug": "florida",
+      "total_open_cdl_jobs": 575,
+      "home_daily_local_jobs": 183,
+      "en_jobs_url": "https://cdljobs.now/cdl-jobs/florida",
+      "es_jobs_url": "https://cdljobs.now/es/trabajos-cdl/florida",
+      "es_license_url": "https://cdljobs.now/es/como-sacar-licencia-cdl/florida"
+    },
+    {
+      "state_code": "WI",
+      "state_name": "Wisconsin",
+      "state_slug": "wisconsin",
+      "total_open_cdl_jobs": 540,
+      "home_daily_local_jobs": 183,
+      "en_jobs_url": "https://cdljobs.now/cdl-jobs/wisconsin",
+      "es_jobs_url": "https://cdljobs.now/es/trabajos-cdl/wisconsin",
+      "es_license_url": "https://cdljobs.now/es/como-sacar-licencia-cdl/wisconsin"
+    },
+    {
+      "state_code": "TN",
+      "state_name": "Tennessee",
+      "state_slug": "tennessee",
+      "total_open_cdl_jobs": 530,
+      "home_daily_local_jobs": 141,
+      "en_jobs_url": "https://cdljobs.now/cdl-jobs/tennessee",
+      "es_jobs_url": "https://cdljobs.now/es/trabajos-cdl/tennessee",
+      "es_license_url": "https://cdljobs.now/es/como-sacar-licencia-cdl/tennessee"
+    },
+    {
+      "state_code": "VA",
+      "state_name": "Virginia",
+      "state_slug": "virginia",
+      "total_open_cdl_jobs": 507,
+      "home_daily_local_jobs": 129,
+      "en_jobs_url": "https://cdljobs.now/cdl-jobs/virginia",
+      "es_jobs_url": "https://cdljobs.now/es/trabajos-cdl/virginia",
+      "es_license_url": "https://cdljobs.now/es/como-sacar-licencia-cdl/virginia"
+    },
+    {
+      "state_code": "MO",
+      "state_name": "Missouri",
+      "state_slug": "missouri",
+      "total_open_cdl_jobs": 497,
+      "home_daily_local_jobs": 115,
+      "en_jobs_url": "https://cdljobs.now/cdl-jobs/missouri",
+      "es_jobs_url": "https://cdljobs.now/es/trabajos-cdl/missouri",
+      "es_license_url": "https://cdljobs.now/es/como-sacar-licencia-cdl/missouri"
+    },
+    {
+      "state_code": "NC",
+      "state_name": "North Carolina",
+      "state_slug": "north-carolina",
+      "total_open_cdl_jobs": 495,
+      "home_daily_local_jobs": 116,
+      "en_jobs_url": "https://cdljobs.now/cdl-jobs/north-carolina",
+      "es_jobs_url": "https://cdljobs.now/es/trabajos-cdl/north-carolina",
+      "es_license_url": "https://cdljobs.now/es/como-sacar-licencia-cdl/north-carolina"
+    },
+    {
+      "state_code": "MI",
+      "state_name": "Michigan",
+      "state_slug": "michigan",
+      "total_open_cdl_jobs": 484,
+      "home_daily_local_jobs": 125,
+      "en_jobs_url": "https://cdljobs.now/cdl-jobs/michigan",
+      "es_jobs_url": "https://cdljobs.now/es/trabajos-cdl/michigan",
+      "es_license_url": "https://cdljobs.now/es/como-sacar-licencia-cdl/michigan"
+    },
+    {
+      "state_code": "MN",
+      "state_name": "Minnesota",
+      "state_slug": "minnesota",
+      "total_open_cdl_jobs": 403,
+      "home_daily_local_jobs": 105,
+      "en_jobs_url": "https://cdljobs.now/cdl-jobs/minnesota",
+      "es_jobs_url": "https://cdljobs.now/es/trabajos-cdl/minnesota",
+      "es_license_url": "https://cdljobs.now/es/como-sacar-licencia-cdl/minnesota"
+    },
+    {
+      "state_code": "KY",
+      "state_name": "Kentucky",
+      "state_slug": "kentucky",
+      "total_open_cdl_jobs": 399,
+      "home_daily_local_jobs": 123,
+      "en_jobs_url": "https://cdljobs.now/cdl-jobs/kentucky",
+      "es_jobs_url": "https://cdljobs.now/es/trabajos-cdl/kentucky",
+      "es_license_url": "https://cdljobs.now/es/como-sacar-licencia-cdl/kentucky"
+    },
+    {
+      "state_code": "SC",
+      "state_name": "South Carolina",
+      "state_slug": "south-carolina",
+      "total_open_cdl_jobs": 348,
+      "home_daily_local_jobs": 61,
+      "en_jobs_url": "https://cdljobs.now/cdl-jobs/south-carolina",
+      "es_jobs_url": "https://cdljobs.now/es/trabajos-cdl/south-carolina",
+      "es_license_url": "https://cdljobs.now/es/como-sacar-licencia-cdl/south-carolina"
+    },
+    {
+      "state_code": "IA",
+      "state_name": "Iowa",
+      "state_slug": "iowa",
+      "total_open_cdl_jobs": 342,
+      "home_daily_local_jobs": 75,
+      "en_jobs_url": "https://cdljobs.now/cdl-jobs/iowa",
+      "es_jobs_url": "https://cdljobs.now/es/trabajos-cdl/iowa",
+      "es_license_url": "https://cdljobs.now/es/como-sacar-licencia-cdl/iowa"
+    },
+    {
+      "state_code": "NJ",
+      "state_name": "New Jersey",
+      "state_slug": "new-jersey",
+      "total_open_cdl_jobs": 336,
+      "home_daily_local_jobs": 79,
+      "en_jobs_url": "https://cdljobs.now/cdl-jobs/new-jersey",
+      "es_jobs_url": "https://cdljobs.now/es/trabajos-cdl/new-jersey",
+      "es_license_url": "https://cdljobs.now/es/como-sacar-licencia-cdl/new-jersey"
+    },
+    {
+      "state_code": "AL",
+      "state_name": "Alabama",
+      "state_slug": "alabama",
+      "total_open_cdl_jobs": 331,
+      "home_daily_local_jobs": 79,
+      "en_jobs_url": "https://cdljobs.now/cdl-jobs/alabama",
+      "es_jobs_url": "https://cdljobs.now/es/trabajos-cdl/alabama",
+      "es_license_url": "https://cdljobs.now/es/como-sacar-licencia-cdl/alabama"
+    },
+    {
+      "state_code": "MD",
+      "state_name": "Maryland",
+      "state_slug": "maryland",
+      "total_open_cdl_jobs": 329,
+      "home_daily_local_jobs": 81,
+      "en_jobs_url": "https://cdljobs.now/cdl-jobs/maryland",
+      "es_jobs_url": "https://cdljobs.now/es/trabajos-cdl/maryland",
+      "es_license_url": "https://cdljobs.now/es/como-sacar-licencia-cdl/maryland"
+    },
+    {
+      "state_code": "MA",
+      "state_name": "Massachusetts",
+      "state_slug": "massachusetts",
+      "total_open_cdl_jobs": 308,
+      "home_daily_local_jobs": 96,
+      "en_jobs_url": "https://cdljobs.now/cdl-jobs/massachusetts",
+      "es_jobs_url": "https://cdljobs.now/es/trabajos-cdl/massachusetts",
+      "es_license_url": "https://cdljobs.now/es/como-sacar-licencia-cdl/massachusetts"
+    },
+    {
+      "state_code": "CO",
+      "state_name": "Colorado",
+      "state_slug": "colorado",
+      "total_open_cdl_jobs": 303,
+      "home_daily_local_jobs": 82,
+      "en_jobs_url": "https://cdljobs.now/cdl-jobs/colorado",
+      "es_jobs_url": "https://cdljobs.now/es/trabajos-cdl/colorado",
+      "es_license_url": "https://cdljobs.now/es/como-sacar-licencia-cdl/colorado"
+    },
+    {
+      "state_code": "LA",
+      "state_name": "Louisiana",
+      "state_slug": "louisiana",
+      "total_open_cdl_jobs": 286,
+      "home_daily_local_jobs": 53,
+      "en_jobs_url": "https://cdljobs.now/cdl-jobs/louisiana",
+      "es_jobs_url": "https://cdljobs.now/es/trabajos-cdl/louisiana",
+      "es_license_url": "https://cdljobs.now/es/como-sacar-licencia-cdl/louisiana"
+    },
+    {
+      "state_code": "KS",
+      "state_name": "Kansas",
+      "state_slug": "kansas",
+      "total_open_cdl_jobs": 278,
+      "home_daily_local_jobs": 47,
+      "en_jobs_url": "https://cdljobs.now/cdl-jobs/kansas",
+      "es_jobs_url": "https://cdljobs.now/es/trabajos-cdl/kansas",
+      "es_license_url": "https://cdljobs.now/es/como-sacar-licencia-cdl/kansas"
+    },
+    {
+      "state_code": "AZ",
+      "state_name": "Arizona",
+      "state_slug": "arizona",
+      "total_open_cdl_jobs": 254,
+      "home_daily_local_jobs": 55,
+      "en_jobs_url": "https://cdljobs.now/cdl-jobs/arizona",
+      "es_jobs_url": "https://cdljobs.now/es/trabajos-cdl/arizona",
+      "es_license_url": "https://cdljobs.now/es/como-sacar-licencia-cdl/arizona"
+    },
+    {
+      "state_code": "WA",
+      "state_name": "Washington",
+      "state_slug": "washington",
+      "total_open_cdl_jobs": 254,
+      "home_daily_local_jobs": 62,
+      "en_jobs_url": "https://cdljobs.now/cdl-jobs/washington",
+      "es_jobs_url": "https://cdljobs.now/es/trabajos-cdl/washington",
+      "es_license_url": "https://cdljobs.now/es/como-sacar-licencia-cdl/washington"
+    },
+    {
+      "state_code": "CT",
+      "state_name": "Connecticut",
+      "state_slug": "connecticut",
+      "total_open_cdl_jobs": 243,
+      "home_daily_local_jobs": 59,
+      "en_jobs_url": "https://cdljobs.now/cdl-jobs/connecticut",
+      "es_jobs_url": "https://cdljobs.now/es/trabajos-cdl/connecticut",
+      "es_license_url": "https://cdljobs.now/es/como-sacar-licencia-cdl/connecticut"
+    },
+    {
+      "state_code": "AR",
+      "state_name": "Arkansas",
+      "state_slug": "arkansas",
+      "total_open_cdl_jobs": 238,
+      "home_daily_local_jobs": 37,
+      "en_jobs_url": "https://cdljobs.now/cdl-jobs/arkansas",
+      "es_jobs_url": "https://cdljobs.now/es/trabajos-cdl/arkansas",
+      "es_license_url": "https://cdljobs.now/es/como-sacar-licencia-cdl/arkansas"
+    },
+    {
+      "state_code": "OK",
+      "state_name": "Oklahoma",
+      "state_slug": "oklahoma",
+      "total_open_cdl_jobs": 238,
+      "home_daily_local_jobs": 43,
+      "en_jobs_url": "https://cdljobs.now/cdl-jobs/oklahoma",
+      "es_jobs_url": "https://cdljobs.now/es/trabajos-cdl/oklahoma",
+      "es_license_url": "https://cdljobs.now/es/como-sacar-licencia-cdl/oklahoma"
+    },
+    {
+      "state_code": "OR",
+      "state_name": "Oregon",
+      "state_slug": "oregon",
+      "total_open_cdl_jobs": 234,
+      "home_daily_local_jobs": 44,
+      "en_jobs_url": "https://cdljobs.now/cdl-jobs/oregon",
+      "es_jobs_url": "https://cdljobs.now/es/trabajos-cdl/oregon",
+      "es_license_url": "https://cdljobs.now/es/como-sacar-licencia-cdl/oregon"
+    },
+    {
+      "state_code": "NE",
+      "state_name": "Nebraska",
+      "state_slug": "nebraska",
+      "total_open_cdl_jobs": 212,
+      "home_daily_local_jobs": 48,
+      "en_jobs_url": "https://cdljobs.now/cdl-jobs/nebraska",
+      "es_jobs_url": "https://cdljobs.now/es/trabajos-cdl/nebraska",
+      "es_license_url": "https://cdljobs.now/es/como-sacar-licencia-cdl/nebraska"
+    },
+    {
+      "state_code": "MS",
+      "state_name": "Mississippi",
+      "state_slug": "mississippi",
+      "total_open_cdl_jobs": 210,
+      "home_daily_local_jobs": 28,
+      "en_jobs_url": "https://cdljobs.now/cdl-jobs/mississippi",
+      "es_jobs_url": "https://cdljobs.now/es/trabajos-cdl/mississippi",
+      "es_license_url": "https://cdljobs.now/es/como-sacar-licencia-cdl/mississippi"
+    },
+    {
+      "state_code": "WV",
+      "state_name": "West Virginia",
+      "state_slug": "west-virginia",
+      "total_open_cdl_jobs": 168,
+      "home_daily_local_jobs": 22,
+      "en_jobs_url": "https://cdljobs.now/cdl-jobs/west-virginia",
+      "es_jobs_url": "https://cdljobs.now/es/trabajos-cdl/west-virginia",
+      "es_license_url": "https://cdljobs.now/es/como-sacar-licencia-cdl/west-virginia"
+    },
+    {
+      "state_code": "UT",
+      "state_name": "Utah",
+      "state_slug": "utah",
+      "total_open_cdl_jobs": 162,
+      "home_daily_local_jobs": 36,
+      "en_jobs_url": "https://cdljobs.now/cdl-jobs/utah",
+      "es_jobs_url": "https://cdljobs.now/es/trabajos-cdl/utah",
+      "es_license_url": "https://cdljobs.now/es/como-sacar-licencia-cdl/utah"
+    },
+    {
+      "state_code": "NV",
+      "state_name": "Nevada",
+      "state_slug": "nevada",
+      "total_open_cdl_jobs": 148,
+      "home_daily_local_jobs": 32,
+      "en_jobs_url": "https://cdljobs.now/cdl-jobs/nevada",
+      "es_jobs_url": "https://cdljobs.now/es/trabajos-cdl/nevada",
+      "es_license_url": "https://cdljobs.now/es/como-sacar-licencia-cdl/nevada"
+    },
+    {
+      "state_code": "ND",
+      "state_name": "North Dakota",
+      "state_slug": "north-dakota",
+      "total_open_cdl_jobs": 140,
+      "home_daily_local_jobs": 27,
+      "en_jobs_url": "https://cdljobs.now/cdl-jobs/north-dakota",
+      "es_jobs_url": "https://cdljobs.now/es/trabajos-cdl/north-dakota",
+      "es_license_url": "https://cdljobs.now/es/como-sacar-licencia-cdl/north-dakota"
+    },
+    {
+      "state_code": "ID",
+      "state_name": "Idaho",
+      "state_slug": "idaho",
+      "total_open_cdl_jobs": 139,
+      "home_daily_local_jobs": 29,
+      "en_jobs_url": "https://cdljobs.now/cdl-jobs/idaho",
+      "es_jobs_url": "https://cdljobs.now/es/trabajos-cdl/idaho",
+      "es_license_url": "https://cdljobs.now/es/como-sacar-licencia-cdl/idaho"
+    },
+    {
+      "state_code": "NH",
+      "state_name": "New Hampshire",
+      "state_slug": "new-hampshire",
+      "total_open_cdl_jobs": 132,
+      "home_daily_local_jobs": 15,
+      "en_jobs_url": "https://cdljobs.now/cdl-jobs/new-hampshire",
+      "es_jobs_url": "https://cdljobs.now/es/trabajos-cdl/new-hampshire",
+      "es_license_url": "https://cdljobs.now/es/como-sacar-licencia-cdl/new-hampshire"
+    },
+    {
+      "state_code": "SD",
+      "state_name": "South Dakota",
+      "state_slug": "south-dakota",
+      "total_open_cdl_jobs": 129,
+      "home_daily_local_jobs": 25,
+      "en_jobs_url": "https://cdljobs.now/cdl-jobs/south-dakota",
+      "es_jobs_url": "https://cdljobs.now/es/trabajos-cdl/south-dakota",
+      "es_license_url": "https://cdljobs.now/es/como-sacar-licencia-cdl/south-dakota"
+    },
+    {
+      "state_code": "ME",
+      "state_name": "Maine",
+      "state_slug": "maine",
+      "total_open_cdl_jobs": 113,
+      "home_daily_local_jobs": 21,
+      "en_jobs_url": "https://cdljobs.now/cdl-jobs/maine",
+      "es_jobs_url": "https://cdljobs.now/es/trabajos-cdl/maine",
+      "es_license_url": "https://cdljobs.now/es/como-sacar-licencia-cdl/maine"
+    },
+    {
+      "state_code": "DE",
+      "state_name": "Delaware",
+      "state_slug": "delaware",
+      "total_open_cdl_jobs": 103,
+      "home_daily_local_jobs": 13,
+      "en_jobs_url": "https://cdljobs.now/cdl-jobs/delaware",
+      "es_jobs_url": "https://cdljobs.now/es/trabajos-cdl/delaware",
+      "es_license_url": "https://cdljobs.now/es/como-sacar-licencia-cdl/delaware"
+    },
+    {
+      "state_code": "NM",
+      "state_name": "New Mexico",
+      "state_slug": "new-mexico",
+      "total_open_cdl_jobs": 102,
+      "home_daily_local_jobs": 32,
+      "en_jobs_url": "https://cdljobs.now/cdl-jobs/new-mexico",
+      "es_jobs_url": "https://cdljobs.now/es/trabajos-cdl/new-mexico",
+      "es_license_url": "https://cdljobs.now/es/como-sacar-licencia-cdl/new-mexico"
+    },
+    {
+      "state_code": "VT",
+      "state_name": "Vermont",
+      "state_slug": "vermont",
+      "total_open_cdl_jobs": 98,
+      "home_daily_local_jobs": 25,
+      "en_jobs_url": "https://cdljobs.now/cdl-jobs/vermont",
+      "es_jobs_url": "https://cdljobs.now/es/trabajos-cdl/vermont",
+      "es_license_url": "https://cdljobs.now/es/como-sacar-licencia-cdl/vermont"
+    },
+    {
+      "state_code": "MT",
+      "state_name": "Montana",
+      "state_slug": "montana",
+      "total_open_cdl_jobs": 90,
+      "home_daily_local_jobs": 23,
+      "en_jobs_url": "https://cdljobs.now/cdl-jobs/montana",
+      "es_jobs_url": "https://cdljobs.now/es/trabajos-cdl/montana",
+      "es_license_url": "https://cdljobs.now/es/como-sacar-licencia-cdl/montana"
+    },
+    {
+      "state_code": "RI",
+      "state_name": "Rhode Island",
+      "state_slug": "rhode-island",
+      "total_open_cdl_jobs": 86,
+      "home_daily_local_jobs": 9,
+      "en_jobs_url": "https://cdljobs.now/cdl-jobs/rhode-island",
+      "es_jobs_url": "https://cdljobs.now/es/trabajos-cdl/rhode-island",
+      "es_license_url": "https://cdljobs.now/es/como-sacar-licencia-cdl/rhode-island"
+    },
+    {
+      "state_code": "WY",
+      "state_name": "Wyoming",
+      "state_slug": "wyoming",
+      "total_open_cdl_jobs": 79,
+      "home_daily_local_jobs": 21,
+      "en_jobs_url": "https://cdljobs.now/cdl-jobs/wyoming",
+      "es_jobs_url": "https://cdljobs.now/es/trabajos-cdl/wyoming",
+      "es_license_url": "https://cdljobs.now/es/como-sacar-licencia-cdl/wyoming"
+    },
+    {
+      "state_code": "DC",
+      "state_name": "District of Columbia",
+      "state_slug": "district-of-columbia",
+      "total_open_cdl_jobs": 72,
+      "home_daily_local_jobs": 5,
+      "en_jobs_url": "https://cdljobs.now/cdl-jobs/district-of-columbia",
+      "es_jobs_url": "https://cdljobs.now/es/trabajos-cdl/district-of-columbia",
+      "es_license_url": "https://cdljobs.now/es/como-sacar-licencia-cdl/district-of-columbia"
+    },
+    {
+      "state_code": "AK",
+      "state_name": "Alaska",
+      "state_slug": "alaska",
+      "total_open_cdl_jobs": 60,
+      "home_daily_local_jobs": 13,
+      "en_jobs_url": "https://cdljobs.now/cdl-jobs/alaska",
+      "es_jobs_url": "https://cdljobs.now/es/trabajos-cdl/alaska",
+      "es_license_url": "https://cdljobs.now/es/como-sacar-licencia-cdl/alaska"
+    },
+    {
+      "state_code": "HI",
+      "state_name": "Hawaii",
+      "state_slug": "hawaii",
+      "total_open_cdl_jobs": 30,
+      "home_daily_local_jobs": 8,
+      "en_jobs_url": "https://cdljobs.now/cdl-jobs/hawaii",
+      "es_jobs_url": "https://cdljobs.now/es/trabajos-cdl/hawaii",
+      "es_license_url": "https://cdljobs.now/es/como-sacar-licencia-cdl/hawaii"
+    }
+  ]
+}
