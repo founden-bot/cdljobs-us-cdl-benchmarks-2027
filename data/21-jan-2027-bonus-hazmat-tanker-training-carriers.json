@@ -1,0 +1,697 @@
+{
+  "snapshot_date_utc": "2026-12-26",
+  "license": "CC-BY-4.0",
+  "source": "https://cdljobs.now/api/v1/jobs",
+  "segments": {
+    "sign_on_bonus": {
+      "live_total": 1072,
+      "sampled": 300,
+      "top_carriers": [
+        {
+          "segment": "sign_on_bonus",
+          "carrier": "Clean Harbors",
+          "carrier_slug": "clean-harbors",
+          "sampled_openings": 35,
+          "direct_apply_count": 0,
+          "stated_pay_examples": "$30.00\u2013$40.00/hr | $37\u2013$38/hr | $33\u2013$38/hr",
+          "sample_locations": "Allentown, PA; Benicia, CA; Kapolei, HI; Superior, WI",
+          "sample_title": "10K SIGN ON BONUS Class A HAZMAT Truck Driver / Equipment Operator",
+          "carrier_page_url": "https://cdljobs.now/companies/clean-harbors"
+        },
+        {
+          "segment": "sign_on_bonus",
+          "carrier": "WM",
+          "carrier_slug": "wm",
+          "sampled_openings": 28,
+          "direct_apply_count": 1,
+          "stated_pay_examples": "$25.00\u2013$33.00/hr | $27\u2013$31/hr | $22.00\u2013$31.00/hr",
+          "sample_locations": "Blaine, MN; Burnsville, MN; Madison, WI; Sioux City, IA",
+          "sample_title": "CDL Truck Driver - $2500 Sign on Bonus, Home Daily, PTO, 401k",
+          "carrier_page_url": "https://cdljobs.now/companies/wm"
+        },
+        {
+          "segment": "sign_on_bonus",
+          "carrier": "Sysco",
+          "carrier_slug": "sysco",
+          "sampled_openings": 24,
+          "direct_apply_count": 5,
+          "stated_pay_examples": "$10.00\u2013$48.00/hr | $29.60\u2013$33.10/hr | $30.21/hr",
+          "sample_locations": "Appleton, WI; Brewster, WA; Green Bay, WI; Harrisonburg, VA",
+          "sample_title": "CDL A Local Delivery Truck Driver $5K Sign On Bonus",
+          "carrier_page_url": "https://cdljobs.now/companies/sysco"
+        },
+        {
+          "segment": "sign_on_bonus",
+          "carrier": "Lazer Logistics",
+          "carrier_slug": "lazer-logistics",
+          "sampled_openings": 17,
+          "direct_apply_count": 9,
+          "stated_pay_examples": "$27.50/hr | $26.00/hr | $25.00\u2013$26.00/hr",
+          "sample_locations": "Allenwood, PA; Davenport, IA; Howard, PA; Iowa City, IA",
+          "sample_title": "Local CDL A Truck Driver - $3000 BONUS",
+          "carrier_page_url": "https://cdljobs.now/companies/lazer-logistics"
+        },
+        {
+          "segment": "sign_on_bonus",
+          "carrier": "Republic Services",
+          "carrier_slug": "republic-services",
+          "sampled_openings": 14,
+          "direct_apply_count": 0,
+          "stated_pay_examples": "$31.25\u2013$42.95/hr | $26.70\u2013$36.75/hr | $24.30\u2013$33.37/hr",
+          "sample_locations": "Colorado Springs, CO; Denver, CO; Englewood, CO; Hagerstown, MD",
+          "sample_title": "HazMat Retail Driver - CDL (A) OTR - $2500 SIGN ON BONUS",
+          "carrier_page_url": "https://cdljobs.now/companies/republic-services"
+        },
+        {
+          "segment": "sign_on_bonus",
+          "carrier": "Denali Water Solutions",
+          "carrier_slug": "denali-water-solutions",
+          "sampled_openings": 12,
+          "direct_apply_count": 4,
+          "stated_pay_examples": "$28\u2013$32/hr | $26\u2013$30/hr | $25\u2013$30/hr",
+          "sample_locations": "Albany, NY; Columbus, OH; Farmington, CT; Pittson, PA",
+          "sample_title": "Class A CDL| Route Driver| $7,500 Sign On Bonus| 4460",
+          "carrier_page_url": "https://cdljobs.now/companies/denali-water-solutions"
+        },
+        {
+          "segment": "sign_on_bonus",
+          "carrier": "PODS",
+          "carrier_slug": "pods",
+          "sampled_openings": 12,
+          "direct_apply_count": 1,
+          "stated_pay_examples": "$26.50/hr | $25.50/hr | $24.50/hr",
+          "sample_locations": "Antioch, TN; Brooklyn, OH; Cleveland, OH; Earth City, MO",
+          "sample_title": "CDL Driver-Local -SIGN ON BONUS",
+          "carrier_page_url": "https://cdljobs.now/companies/pods"
+        },
+        {
+          "segment": "sign_on_bonus",
+          "carrier": "Performance Food Group",
+          "carrier_slug": "performance-food-group",
+          "sampled_openings": 11,
+          "direct_apply_count": 0,
+          "stated_pay_examples": "$33.50/hr | $32.50/hr | $30.00/hr",
+          "sample_locations": "Budd Lake, NJ; Hurricane, UT; Jackson, WI; Maple Grove, MN",
+          "sample_title": "$3,000 Sign-on Bonus! CDL-A Delivery Driver",
+          "carrier_page_url": "https://cdljobs.now/companies/performance-food-group"
+        },
+        {
+          "segment": "sign_on_bonus",
+          "carrier": "Ferrellgas",
+          "carrier_slug": "ferrellgas",
+          "sampled_openings": 11,
+          "direct_apply_count": 0,
+          "stated_pay_examples": "$28.28\u2013$30.18/hr | $30.00/hr | $29.00/hr",
+          "sample_locations": "Candor, NY; Gunnison, CO; Preble, NY; Steamboat Springs, CO",
+          "sample_title": "Truck Driver $2500 Sign On Bonus!**",
+          "carrier_page_url": "https://cdljobs.now/companies/ferrellgas"
+        },
+        {
+          "segment": "sign_on_bonus",
+          "carrier": "Waste Connections",
+          "carrier_slug": "waste-connections",
+          "sampled_openings": 10,
+          "direct_apply_count": 0,
+          "stated_pay_examples": "$31.00\u2013$36.00/hr | $27\u2013$29/hr | $28/hr",
+          "sample_locations": "Granby, CO; Mammoth Lakes, CA; Mckinney, TX; Susanville, CA",
+          "sample_title": "Residential Route Driver $10,000 SIGN ON BONUS",
+          "carrier_page_url": "https://cdljobs.now/companies/waste-connections"
+        },
+        {
+          "segment": "sign_on_bonus",
+          "carrier": "Paper Transport",
+          "carrier_slug": "paper-transport",
+          "sampled_openings": 9,
+          "direct_apply_count": 4,
+          "stated_pay_examples": "$30\u2013$32/hr | $30.00/hr | $30/hr",
+          "sample_locations": "Brooklyn Park, MN; Franklin, WI; Holiday City, OH; Lynchburg, VA",
+          "sample_title": "Home Daily Class A CDL Driver  -SPOTTER/SHUTTLE Driver  $5000 Sign On Bonus in Sheboygan, WI",
+          "carrier_page_url": "https://cdljobs.now/companies/paper-transport"
+        },
+        {
+          "segment": "sign_on_bonus",
+          "carrier": "Bunzl Distribution",
+          "carrier_slug": "bunzl",
+          "sampled_openings": 8,
+          "direct_apply_count": 0,
+          "stated_pay_examples": "$33.50/hr | $32.21/hr | $32/hr",
+          "sample_locations": "Aurora, CO; Fairfield, OH; Maple Grove, MN; Milwaukee, WI",
+          "sample_title": "Class A CDL Driver | Monday-Friday | $3000 Sign on Bonus",
+          "carrier_page_url": "https://cdljobs.now/companies/bunzl"
+        }
+      ]
+    },
+    "hazmat": {
+      "live_total": 291,
+      "sampled": 291,
+      "top_carriers": [
+        {
+          "segment": "hazmat",
+          "carrier": "Action Resources",
+          "carrier_slug": "action-resources",
+          "sampled_openings": 52,
+          "direct_apply_count": 0,
+          "stated_pay_examples": "$80,000\u2013$90,000/yr | $80,000/yr",
+          "sample_locations": "Acworth, NH; Alabama; Arizona; Idaho",
+          "sample_title": "Hazmat - CDL-A Company Driver - 1yr EXP Required - OTR - $80k - $90k per year - H/N Endorsements Required",
+          "carrier_page_url": "https://cdljobs.now/companies/action-resources"
+        },
+        {
+          "segment": "hazmat",
+          "carrier": "Clean Harbors",
+          "carrier_slug": "clean-harbors",
+          "sampled_openings": 44,
+          "direct_apply_count": 0,
+          "stated_pay_examples": "$30.00\u2013$40.00/hr | $30.00\u2013$34.00/hr | $30\u2013$32/hr",
+          "sample_locations": "Allentown, PA; Canonsburg, PA; Cranston, RI; South Plainfield, NJ",
+          "sample_title": "10K SIGN ON BONUS Class A HAZMAT Truck Driver / Equipment Operator",
+          "carrier_page_url": "https://cdljobs.now/companies/clean-harbors"
+        },
+        {
+          "segment": "hazmat",
+          "carrier": "Sherwin-Williams",
+          "carrier_slug": "sherwin-williams",
+          "sampled_openings": 26,
+          "direct_apply_count": 1,
+          "stated_pay_examples": "$30.00/hr | $25/hr | $24.00/hr",
+          "sample_locations": "East Hartford, CT; Edison, NJ; King of Prussia, PA; South Portland, ME",
+          "sample_title": "Delivery Driver - CDL/Hazmat",
+          "carrier_page_url": "https://cdljobs.now/companies/sherwin-williams"
+        },
+        {
+          "segment": "hazmat",
+          "carrier": "Republic Services",
+          "carrier_slug": "republic-services",
+          "sampled_openings": 25,
+          "direct_apply_count": 2,
+          "stated_pay_examples": "$31.25\u2013$42.95/hr | $29.15\u2013$40.10/hr | $26.55\u2013$36.52/hr",
+          "sample_locations": "Indianapolis, IN; Portland, ME; Skowhegan, ME; Tacoma, WA",
+          "sample_title": "HazMat Retail Driver - CDL (A) OTR - $2500 SIGN ON BONUS",
+          "carrier_page_url": "https://cdljobs.now/companies/republic-services"
+        },
+        {
+          "segment": "hazmat",
+          "carrier": "TransForce",
+          "carrier_slug": "transforce",
+          "sampled_openings": 21,
+          "direct_apply_count": 4,
+          "stated_pay_examples": "$35/hr | $33.25/hr | $1,200/wk",
+          "sample_locations": "Columbus, OH; Everett, WA; Fort Lauderdale, FL; Winston Salem, NC",
+          "sample_title": "CDL A Local Tanker Driver (Hazmat Required)",
+          "carrier_page_url": "https://cdljobs.now/companies/transforce"
+        },
+        {
+          "segment": "hazmat",
+          "carrier": "Penske Logistics",
+          "carrier_slug": "penske",
+          "sampled_openings": 20,
+          "direct_apply_count": 20,
+          "stated_pay_examples": "average $100,000/yr | average $110,000/yr | average $78,000/yr",
+          "sample_locations": "Memphis, TN; Roanoke, VA; Rocklin, CA; San Antonio, TX",
+          "sample_title": "Flex Truck Driver - Class A Hazmat - Penske Logistics",
+          "carrier_page_url": "https://cdljobs.now/companies/penske"
+        },
+        {
+          "segment": "hazmat",
+          "carrier": "CHS",
+          "carrier_slug": "chs",
+          "sampled_openings": 17,
+          "direct_apply_count": 0,
+          "stated_pay_examples": "$28.26/hr",
+          "sample_locations": "Coffeyville, KS; Council Bluffs, IA; Fargo, ND; Milwaukee, WI",
+          "sample_title": "Hazmat Truck Driver",
+          "carrier_page_url": "https://cdljobs.now/companies/chs"
+        },
+        {
+          "segment": "hazmat",
+          "carrier": "Heniff Transportation Systems",
+          "carrier_slug": "heniff-transportation",
+          "sampled_openings": 14,
+          "direct_apply_count": 0,
+          "stated_pay_examples": "up to $110,000/yr",
+          "sample_locations": "Crown Point, IN; De Kalb, MS; Illinois; Kenosha, WI",
+          "sample_title": "Hazmat - CDL-A Company Driver - 1yr EXP Required - Regional - $110k per year - TWIC/N/H Endorsements Required",
+          "carrier_page_url": "https://cdljobs.now/companies/heniff-transportation"
+        },
+        {
+          "segment": "hazmat",
+          "carrier": "Quality Carriers",
+          "carrier_slug": "quality-carriers",
+          "sampled_openings": 11,
+          "direct_apply_count": 3,
+          "stated_pay_examples": "",
+          "sample_locations": "Connecticut; Kentucky; Longmeadow, MA; Tennessee",
+          "sample_title": "Class A CDL Tanker Hazmat Truck Driver",
+          "carrier_page_url": "https://cdljobs.now/companies/quality-carriers"
+        },
+        {
+          "segment": "hazmat",
+          "carrier": "Andrews Logistics",
+          "carrier_slug": "andrews-logistics",
+          "sampled_openings": 11,
+          "direct_apply_count": 0,
+          "stated_pay_examples": "$0.68\u2013$0.80/mi",
+          "sample_locations": "Indianapolis, IN; Louisville, KY; Pennsylvania; Redding, CA",
+          "sample_title": "Hazmat - CDL-A Company Driver - 1yr EXP Required - Regional - Tanker - H/N Endorsements Required",
+          "carrier_page_url": "https://cdljobs.now/companies/andrews-logistics"
+        },
+        {
+          "segment": "hazmat",
+          "carrier": "Martin Transport",
+          "carrier_slug": "martin-transport",
+          "sampled_openings": 10,
+          "direct_apply_count": 0,
+          "stated_pay_examples": "",
+          "sample_locations": "Ashland, OH; Florida; Kennewick, WA; Louisiana",
+          "sample_title": "Hazmat - CDL-A Company Driver - 1yr EXP Required - Local - H Endorsements Required",
+          "carrier_page_url": "https://cdljobs.now/companies/martin-transport"
+        },
+        {
+          "segment": "hazmat",
+          "carrier": "Calhoun Truck Lines",
+          "carrier_slug": "calhoun-truck-lines",
+          "sampled_openings": 6,
+          "direct_apply_count": 0,
+          "stated_pay_examples": "up to $4,000/wk | $4,000/wk",
+          "sample_locations": "Athens, GA; Chicago, IL; Frametown, WV; Keiser, AR",
+          "sample_title": "Hazmat - CDL-A Owner Operator - 2yrs EXP Required - Regional - Intermodal - H Endorsements Required",
+          "carrier_page_url": "https://cdljobs.now/companies/calhoun-truck-lines"
+        }
+      ]
+    },
+    "tanker": {
+      "live_total": 219,
+      "sampled": 219,
+      "top_carriers": [
+        {
+          "segment": "tanker",
+          "carrier": "Quality Carriers",
+          "carrier_slug": "quality-carriers",
+          "sampled_openings": 39,
+          "direct_apply_count": 17,
+          "stated_pay_examples": "",
+          "sample_locations": "Appleton, WI; Connecticut; Kentucky; Longmeadow, MA",
+          "sample_title": "CDL-A Tanker Truck Driver \u2013 Chemical Transportation",
+          "carrier_page_url": "https://cdljobs.now/companies/quality-carriers"
+        },
+        {
+          "segment": "tanker",
+          "carrier": "Indian River Transport",
+          "carrier_slug": "indian-river-transport",
+          "sampled_openings": 38,
+          "direct_apply_count": 0,
+          "stated_pay_examples": "$0.58/mi",
+          "sample_locations": "Clearfield, UT; Delaware; Jacksonville, FL; Keiser, AR",
+          "sample_title": "CDL-A Company Driver - 1yr EXP Required - Regional - Tanker - N Endorsements Required",
+          "carrier_page_url": "https://cdljobs.now/companies/indian-river-transport"
+        },
+        {
+          "segment": "tanker",
+          "carrier": "Clean Harbors",
+          "carrier_slug": "clean-harbors",
+          "sampled_openings": 24,
+          "direct_apply_count": 0,
+          "stated_pay_examples": "$28.00\u2013$30.00/hr | $25.00\u2013$30.00/hr | $28.00/hr",
+          "sample_locations": "Bishopville, SC; Clute, TX; El Paso, TX; Knoxville, TN",
+          "sample_title": "Driver Class A - Hazmat / Tanker",
+          "carrier_page_url": "https://cdljobs.now/companies/clean-harbors"
+        },
+        {
+          "segment": "tanker",
+          "carrier": "Schneider",
+          "carrier_slug": "schneider",
+          "sampled_openings": 23,
+          "direct_apply_count": 13,
+          "stated_pay_examples": "$1,190\u2013$1,460/wk | $1,210\u2013$1,480/wk | $1,240\u2013$1,515/wk",
+          "sample_locations": "CISCO, TX; TEXARKANA, TX +3 more; GREEN BAY, WI; JOLIET, IL +3 more; JACKSONVILLE, FL; DENVER, CO +3 more; MARTINSBURG, WV; YORK, PA +2 more",
+          "sample_title": "Jet-Set Tanker truck driver | Top drivers earn up to $86,000 | Up to $5,000 sign-on bonus",
+          "carrier_page_url": "https://cdljobs.now/companies/schneider"
+        },
+        {
+          "segment": "tanker",
+          "carrier": "TransForce",
+          "carrier_slug": "transforce",
+          "sampled_openings": 15,
+          "direct_apply_count": 3,
+          "stated_pay_examples": "$35/hr | $31.10/hr | $29.80/hr",
+          "sample_locations": "Kansas City, KS; Omaha, NE; Pomona, CA; Wahoo, NE",
+          "sample_title": "CDL A Local Tanker Driver (Hazmat Required)",
+          "carrier_page_url": "https://cdljobs.now/companies/transforce"
+        },
+        {
+          "segment": "tanker",
+          "carrier": "Andrews Logistics",
+          "carrier_slug": "andrews-logistics",
+          "sampled_openings": 11,
+          "direct_apply_count": 0,
+          "stated_pay_examples": "$0.68\u2013$0.80/mi",
+          "sample_locations": "Indianapolis, IN; Louisville, KY; Pennsylvania; Redding, CA",
+          "sample_title": "Hazmat - CDL-A Company Driver - 1yr EXP Required - Regional - Tanker - H/N Endorsements Required",
+          "carrier_page_url": "https://cdljobs.now/companies/andrews-logistics"
+        },
+        {
+          "segment": "tanker",
+          "carrier": "Keystops",
+          "carrier_slug": "keystops",
+          "sampled_openings": 10,
+          "direct_apply_count": 2,
+          "stated_pay_examples": "$23/hr",
+          "sample_locations": "Franklin, KY; Indiana; Kentucky; New Albany, IN",
+          "sample_title": "CDL B Local Truck Driver - Earn $23 Per Hour - Tanker Endorsement Required -Louisville, KY",
+          "carrier_page_url": "https://cdljobs.now/companies/keystops"
+        },
+        {
+          "segment": "tanker",
+          "carrier": "Action Resources",
+          "carrier_slug": "action-resources",
+          "sampled_openings": 10,
+          "direct_apply_count": 0,
+          "stated_pay_examples": "$80,000/yr",
+          "sample_locations": "Alabama; Florida; Mississippi; New York",
+          "sample_title": "Hazmat - CDL-A Company Driver - 1yr EXP Required - Regional - Tanker - H/N Endorsements Required",
+          "carrier_page_url": "https://cdljobs.now/companies/action-resources"
+        },
+        {
+          "segment": "tanker",
+          "carrier": "TransWood",
+          "carrier_slug": "transwood",
+          "sampled_openings": 6,
+          "direct_apply_count": 0,
+          "stated_pay_examples": "up to $2,600/wk | $1,250\u2013$1,750/wk | $1,900\u2013$2,100/wk",
+          "sample_locations": "Kentucky; New Mexico; Tennessee; Texas",
+          "sample_title": "CDL-A Local Tanker Truck Drivers at TransWood - Claunch, New Mexico",
+          "carrier_page_url": "https://cdljobs.now/companies/transwood"
+        },
+        {
+          "segment": "tanker",
+          "carrier": "Republic Services",
+          "carrier_slug": "republic-services",
+          "sampled_openings": 5,
+          "direct_apply_count": 0,
+          "stated_pay_examples": "$25.80\u2013$35.47/hr",
+          "sample_locations": "Houston, TX; Lancaster, PA; Lancaster, PA; Lewisberry, PA; Laveen, AZ",
+          "sample_title": "CDL A Field Driver / Technician (Tanker & HazMat)",
+          "carrier_page_url": "https://cdljobs.now/companies/republic-services"
+        },
+        {
+          "segment": "tanker",
+          "carrier": "Primo Brands",
+          "carrier_slug": "primo-brands",
+          "sampled_openings": 3,
+          "direct_apply_count": 0,
+          "stated_pay_examples": "$34.16 /hr | $34.16/hr | $32.00/hr",
+          "sample_locations": "Hollis, ME; Poland, ME; Woodridge, IL",
+          "sample_title": "Tanker Driver CDL-A",
+          "carrier_page_url": "https://cdljobs.now/companies/primo-brands"
+        },
+        {
+          "segment": "tanker",
+          "carrier": "Standard Logistics",
+          "carrier_slug": "standard-logistics",
+          "sampled_openings": 3,
+          "direct_apply_count": 0,
+          "stated_pay_examples": "",
+          "sample_locations": "Myerstown, PA; Tampa, FL",
+          "sample_title": "CDL A Pneumatic Tanker Driver - PM Shift",
+          "carrier_page_url": "https://cdljobs.now/companies/standard-logistics"
+        }
+      ]
+    },
+    "flatbed": {
+      "live_total": 596,
+      "sampled": 300,
+      "top_carriers": [
+        {
+          "segment": "flatbed",
+          "carrier": "TransForce",
+          "carrier_slug": "transforce",
+          "sampled_openings": 34,
+          "direct_apply_count": 10,
+          "stated_pay_examples": "$37.50/hr | $26/hr | $1,000/wk",
+          "sample_locations": "Asheville, NC; Dalton, OH; EUFAULA, AL; Elkton, FL",
+          "sample_title": "Regional CDL A Flatbed Driver - $37.50 per hour plus OT after 40 - $1000 Sign On Bonus",
+          "carrier_page_url": "https://cdljobs.now/companies/transforce"
+        },
+        {
+          "segment": "flatbed",
+          "carrier": "System Transport",
+          "carrier_slug": "system-transport",
+          "sampled_openings": 33,
+          "direct_apply_count": 5,
+          "stated_pay_examples": "$0.61\u2013$0.79/mi | average $1,862.00\u2013$2,177.00/wk | $1,639.00\u2013$2,089.00/wk",
+          "sample_locations": "Colorado; Evanston, WY; Indiana; New Mexico",
+          "sample_title": "Home Every Weekend! Flatbed CDL-A Driver: $0.61 - $0.79 CPM &plus; $5K Hiring Bonus",
+          "carrier_page_url": "https://cdljobs.now/companies/system-transport"
+        },
+        {
+          "segment": "flatbed",
+          "carrier": "Crete Carrier",
+          "carrier_slug": "crete-carrier",
+          "sampled_openings": 33,
+          "direct_apply_count": 0,
+          "stated_pay_examples": "$0.58\u2013$0.61/mi | $0.72\u2013$0.75/mi",
+          "sample_locations": "Delaware; Illinois; Kentucky; Maryland",
+          "sample_title": "CDL-A Truck Driver: Mid-Atlantic Regional, 5.5-Day, Flatbed (HNP)",
+          "carrier_page_url": "https://cdljobs.now/companies/crete-carrier"
+        },
+        {
+          "segment": "flatbed",
+          "carrier": "Keim TS",
+          "carrier_slug": "keim-ts",
+          "sampled_openings": 32,
+          "direct_apply_count": 0,
+          "stated_pay_examples": "$0.63/mi | $75,000\u2013$85,000/yr",
+          "sample_locations": "Austin, TX; Iowa; Missouri; Nebraska",
+          "sample_title": "CDL-A Company Driver - Regional - Flatbed - $75k - $85k per year",
+          "carrier_page_url": "https://cdljobs.now/companies/keim-ts"
+        },
+        {
+          "segment": "flatbed",
+          "carrier": "Western Express",
+          "carrier_slug": "western-express",
+          "sampled_openings": 31,
+          "direct_apply_count": 0,
+          "stated_pay_examples": "up to $92,000/yr | up to $130,000/yr | up to $5,200/wk",
+          "sample_locations": "Illinois; Indiana; Iowa; New York",
+          "sample_title": "CDL-A Truck Driver - Entry Level Flatbed",
+          "carrier_page_url": "https://cdljobs.now/companies/western-express"
+        },
+        {
+          "segment": "flatbed",
+          "carrier": "Contrans Flatbed Group USA",
+          "carrier_slug": "contrans-flatbed",
+          "sampled_openings": 20,
+          "direct_apply_count": 0,
+          "stated_pay_examples": "up to $2,000/wk | up to $90,000/yr | $2,000/wk",
+          "sample_locations": "Alabama; Maryland; North Carolina; South Carolina",
+          "sample_title": "Local CDL A Truck Driver - Home Daily, Home Weekends at Contrans Flatbed USA - Brinklow, Maryland",
+          "carrier_page_url": "https://cdljobs.now/companies/contrans-flatbed"
+        },
+        {
+          "segment": "flatbed",
+          "carrier": "Schneider",
+          "carrier_slug": "schneider",
+          "sampled_openings": 19,
+          "direct_apply_count": 7,
+          "stated_pay_examples": "$1,440\u2013$1,605/wk | $1,325\u2013$1,625/wk | $1,350\u2013$1,650/wk",
+          "sample_locations": "CAPITOL HEIGHTS, MD; GAITHERSBURG, MD +3 more; NASHVILLE, TN; LEBANON, TN +3 more; ROSEMOUNT, MN; SAINT JOSEPH, MO; BOLCKOW, MO +3 more",
+          "sample_title": "Part-time Dedicated Flatbed truck driver - The Home Depot | Top drivers earn up to $83,700 | Up to $3,000 sign-on bonus",
+          "carrier_page_url": "https://cdljobs.now/companies/schneider"
+        },
+        {
+          "segment": "flatbed",
+          "carrier": "Standard Logistics",
+          "carrier_slug": "standard-logistics",
+          "sampled_openings": 16,
+          "direct_apply_count": 0,
+          "stated_pay_examples": "",
+          "sample_locations": "Dallas, TX; Gloucester City, NJ; Michigan City, IN; Myerstown, PA",
+          "sample_title": "CDL A Local Flatbed- Gloucester City",
+          "carrier_page_url": "https://cdljobs.now/companies/standard-logistics"
+        },
+        {
+          "segment": "flatbed",
+          "carrier": "Loudon County Trucking",
+          "carrier_slug": "loudon-county-trucking",
+          "sampled_openings": 13,
+          "direct_apply_count": 0,
+          "stated_pay_examples": "$1,800\u2013$2,000/wk",
+          "sample_locations": "Indiana; Louisville, KY; Ohio; Pennsylvania",
+          "sample_title": "CDL-A Company Driver - 1yr EXP Required - Regional - Flatbed - $1.8k - $2k per week",
+          "carrier_page_url": "https://cdljobs.now/companies/loudon-county-trucking"
+        },
+        {
+          "segment": "flatbed",
+          "carrier": "Anderson Trucking Service (ATS)",
+          "carrier_slug": "anderson-trucking-service",
+          "sampled_openings": 10,
+          "direct_apply_count": 2,
+          "stated_pay_examples": "up to $3,100/wk | $0.86/mi",
+          "sample_locations": "Illinois; Indiana; Minnesota; North Dakota",
+          "sample_title": "Class A CDL Lease Driver - 6mo EXP Required - OTR - Flatbed - $1.7k - $3.1k per week",
+          "carrier_page_url": "https://cdljobs.now/companies/anderson-trucking-service"
+        },
+        {
+          "segment": "flatbed",
+          "carrier": "Decker Truck Line",
+          "carrier_slug": "decker-truck-line",
+          "sampled_openings": 7,
+          "direct_apply_count": 0,
+          "stated_pay_examples": "$0.63\u2013$0.75/mi | up to $106,000+/yr | up to $112,000/yr",
+          "sample_locations": "Georgia; Illinois; Michigan; Ohio",
+          "sample_title": "CDL-A Company Driver - Regional - Flatbed - $106k per year",
+          "carrier_page_url": "https://cdljobs.now/companies/decker-truck-line"
+        },
+        {
+          "segment": "flatbed",
+          "carrier": "Ryder",
+          "carrier_slug": "ryder",
+          "sampled_openings": 6,
+          "direct_apply_count": 0,
+          "stated_pay_examples": "$33.00/hr | $21.00/hr | average $1,850/wk",
+          "sample_locations": "Miami, FL; Reading, PA; Riviera Beach, FL; Sealy, TX",
+          "sample_title": "Regional hourly Class A Flatbed driver",
+          "carrier_page_url": "https://cdljobs.now/companies/ryder"
+        }
+      ]
+    },
+    "paid_training": {
+      "live_total": 555,
+      "sampled": 300,
+      "top_carriers": [
+        {
+          "segment": "paid_training",
+          "carrier": "FedEx Freight",
+          "carrier_slug": "fedex-freight",
+          "sampled_openings": 87,
+          "direct_apply_count": 0,
+          "stated_pay_examples": "$32.91/hr | $32.47/hr | $32.01/hr",
+          "sample_locations": "Abington, MA; Flagstaff, AZ; Newark, NJ; North Billerica, MA",
+          "sample_title": "Driver Apprentice-City",
+          "carrier_page_url": "https://cdljobs.now/companies/fedex-freight"
+        },
+        {
+          "segment": "paid_training",
+          "carrier": "Summit School Services",
+          "carrier_slug": "summit-school-services",
+          "sampled_openings": 81,
+          "direct_apply_count": 0,
+          "stated_pay_examples": "up to $45.02/hr | $33.88/hr | $28\u2013$32/hr",
+          "sample_locations": "Campton, NH; Plymouth, NH; Saint Helens, OR; San Carlos, CA",
+          "sample_title": "School Bus Driver \u2013 No Experience Necessary \u2013 Training Provided",
+          "carrier_page_url": "https://cdljobs.now/companies/summit-school-services"
+        },
+        {
+          "segment": "paid_training",
+          "carrier": "MV Transportation",
+          "carrier_slug": "mv-transportation",
+          "sampled_openings": 18,
+          "direct_apply_count": 0,
+          "stated_pay_examples": "$31.42/hr | $30.98/hr | $30.15/hr",
+          "sample_locations": "Pinole, CA; Redwood City, CA; San Francisco, CA; Santa Rosa, CA",
+          "sample_title": "Driver",
+          "carrier_page_url": "https://cdljobs.now/companies/mv-transportation"
+        },
+        {
+          "segment": "paid_training",
+          "carrier": "Performance Food Group",
+          "carrier_slug": "performance-food-group",
+          "sampled_openings": 17,
+          "direct_apply_count": 0,
+          "stated_pay_examples": "$31.50/hr | $30.20/hr | $28.00/hr",
+          "sample_locations": "Des Moines, IA; Rock Island, IL; Rogers, MN; Saugus, MA",
+          "sample_title": "Entry-Level Delivery Driver - CDL Class A",
+          "carrier_page_url": "https://cdljobs.now/companies/performance-food-group"
+        },
+        {
+          "segment": "paid_training",
+          "carrier": "GFL Environmental",
+          "carrier_slug": "gfl-environmental",
+          "sampled_openings": 16,
+          "direct_apply_count": 2,
+          "stated_pay_examples": "$28\u2013$32/hr | $28\u2013$30/hr | $26.00\u2013$30.00+/hr",
+          "sample_locations": "Chester, VA; Mechanicsville, VA; Decatur, IL; Jacksonville, IL; Morton, IL",
+          "sample_title": "CDL Driver - Residential",
+          "carrier_page_url": "https://cdljobs.now/companies/gfl-environmental"
+        },
+        {
+          "segment": "paid_training",
+          "carrier": "McLane Company",
+          "carrier_slug": "mclane",
+          "sampled_openings": 11,
+          "direct_apply_count": 0,
+          "stated_pay_examples": "$30.65/hr | $27.50/hr | $25.00/hr",
+          "sample_locations": "Frankfort, KY 40601; Glenwood, IL 60425; Oklahoma City, OK 73149; Riverside, CA 92507",
+          "sample_title": "Driver Trainee (CDL-A Required)",
+          "carrier_page_url": "https://cdljobs.now/companies/mclane"
+        },
+        {
+          "segment": "paid_training",
+          "carrier": "Republic Services",
+          "carrier_slug": "republic-services",
+          "sampled_openings": 10,
+          "direct_apply_count": 0,
+          "stated_pay_examples": "$23/hr | $20.65\u2013$22.72/hr | $20.25\u2013$22.30/hr",
+          "sample_locations": "Baltimore, MD; Cincinnati, OH; Colorado Springs, CO; Inver Grove Heights, MN",
+          "sample_title": "Driver Trainee",
+          "carrier_page_url": "https://cdljobs.now/companies/republic-services"
+        },
+        {
+          "segment": "paid_training",
+          "carrier": "Clean Harbors",
+          "carrier_slug": "clean-harbors",
+          "sampled_openings": 8,
+          "direct_apply_count": 0,
+          "stated_pay_examples": "$26/hr | $25/hr | $24.00\u2013$25.00/hr",
+          "sample_locations": "Blaine, MN; Cloquet, MN; Eagan, MN; Elgin, IL",
+          "sample_title": "Class B CDL Trainee",
+          "carrier_page_url": "https://cdljobs.now/companies/clean-harbors"
+        },
+        {
+          "segment": "paid_training",
+          "carrier": "Safety-Kleen",
+          "carrier_slug": "safety-kleen",
+          "sampled_openings": 7,
+          "direct_apply_count": 0,
+          "stated_pay_examples": "$26/hr | $25/hr | $24.00\u2013$25.00/hr",
+          "sample_locations": "Blaine, MN; Cloquet, MN; Dolton, IL; Eagan, MN",
+          "sample_title": "Class B CDL Trainee",
+          "carrier_page_url": "https://cdljobs.now/companies/safety-kleen"
+        },
+        {
+          "segment": "paid_training",
+          "carrier": "Vail Resorts",
+          "carrier_slug": "vail-resorts",
+          "sampled_openings": 6,
+          "direct_apply_count": 0,
+          "stated_pay_examples": "$25.00\u2013$30.29/hr | $25.00\u2013$27.53/hr",
+          "sample_locations": "Beaver Creek, CO; Breckenridge, CO; Keystone, CO; Kirkwood, CA",
+          "sample_title": "Experienced CDL Driver",
+          "carrier_page_url": "https://cdljobs.now/companies/vail-resorts"
+        },
+        {
+          "segment": "paid_training",
+          "carrier": "Penske Logistics",
+          "carrier_slug": "penske",
+          "sampled_openings": 4,
+          "direct_apply_count": 4,
+          "stated_pay_examples": "$30.50/hr | $26.00/hr | $25.00/hr",
+          "sample_locations": "Clyde, OH; Lacey, WA; Oswego, NY; Princeton, IN",
+          "sample_title": "Apprentice Truck Driver - CDL Class A - Penske Logistics",
+          "carrier_page_url": "https://cdljobs.now/companies/penske"
+        },
+        {
+          "segment": "paid_training",
+          "carrier": "Waste Connections",
+          "carrier_slug": "waste-connections",
+          "sampled_openings": 4,
+          "direct_apply_count": 0,
+          "stated_pay_examples": "$30.00/hr | $19.00\u2013$25.00/hr | $21/hr",
+          "sample_locations": "Anchorage, AK; Juneau, AK; Monroe, LA",
+          "sample_title": "CDL Trainee in Juneau AK",
+          "carrier_page_url": "https://cdljobs.now/companies/waste-connections"
+        }
+      ]
+    }
+  }
+}
