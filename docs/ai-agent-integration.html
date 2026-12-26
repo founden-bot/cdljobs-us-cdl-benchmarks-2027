@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CDLJobs.Now Live MCP Server (v1.8.0) &amp; Bilingual A2A Agent Integration Guide</title>
+  <meta name="description" content="Connect Claude, ChatGPT, Cursor, or any MCP/A2A agent to 15,023 live US CDL truck driving jobs across all 50 states + DC in English and Spanish." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebAPI",
+    "name": "CDLJobs.Now US CDL Jobs MCP Server & Bilingual A2A Agent",
+    "url": "https://cdljobs.now/apps",
+    "documentation": "https://cdljobs.now/openapi.json",
+    "provider": {
+      "@type": "Organization",
+      "name": "CDLJobs.Now",
+      "url": "https://cdljobs.now"
+    },
+    "inLanguage": ["en", "es"],
+    "isAccessibleForFree": true
+  }
+  </script>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 820px; margin: 2rem auto; padding: 0 1.25rem; line-height: 1.6; color: #111827; background: #ffffff; }
+    h1, h2 { color: #0f172a; }
+    code, pre { background: #f3f4f6; border-radius: 6px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    pre { padding: 1rem; overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; margin: 1.25rem 0; }
+    th, td { text-align: left; padding: 0.6rem; border-bottom: 1px solid #e5e7eb; }
+    a { color: #1d4ed8; }
+  </style>
+</head>
+<body>
+  <h1>CDLJobs.Now Live MCP Server (v1.8.0) &amp; Bilingual A2A Agent</h1>
+  <p>Query <strong>15,023 live US CDL-A and CDL-B truck driving jobs</strong> across all 50 states + DC (snapshot verified December 26, 2026) directly from Claude, ChatGPT, Cursor, Windsurf, or any A2A-compatible assistant in English or Spanish.</p>
+
+  <h2>Live Endpoints</h2>
+  <table>
+    <thead><tr><th>Protocol</th><th>Endpoint</th><th>Registry / Verification</th></tr></thead>
+    <tbody>
+      <tr><td>MCP (Streamable HTTP, 11 tools)</td><td><code>https://cdljobs.now/api/mcp</code></td><td>Official MCP Registry <code>now.cdljobs/mcp</code> v1.8.0, <a href="https://mcp.tc/i/cdljobs-now">mcp.tc</a>, <a href="https://glama.ai/mcp/connectors/now.cdljobs/mcp">Glama</a></td></tr>
+      <tr><td>A2A Agent (5 bilingual skills)</td><td><code>https://cdljobs.now/api/a2a</code></td><td><a href="https://cdljobs.now/.well-known/agent-card.json">Agent Card (Grade A)</a>, <a href="https://agenstry.com/agents/cdljobs.now">Agenstry</a>, <a href="https://a2a.directory/agents/cdljobs-now-cdl-truck-driving-jobs-agent">a2a.directory</a></td></tr>
+      <tr><td>OpenAPI 3.1 REST Spec</td><td><code>https://cdljobs.now/openapi.json</code></td><td>Free read-only JSON access, zero API key required</td></tr>
+      <tr><td>Machine-Readable Quickstart</td><td><a href="https://founden-bot.github.io/cdljobs-us-cdl-benchmarks-2027/mcp-a2a-quickstart.json">mcp-a2a-quickstart.json</a></td><td>CC BY 4.0 Open Data (<a href="https://zenodo.org/records/25650919">DOI 25650919</a>, <a href="https://zenodo.org/records/25651898">DOI 25651898</a>)</td></tr>
+    </tbody>
+  </table>
+
+  <h2>MCP Client Configuration (Claude Desktop / Cursor / Windsurf)</h2>
+  <pre>{
+  "mcpServers": {
+    "cdljobs-now": {
+      "url": "https://cdljobs.now/api/mcp",
+      "transport": "streamable-http"
+    }
+  }
+}</pre>
+
+  <h2>January 2027 Driver Pay &amp; Spanish 51-State Live Hubs</h2>
+  <ul>
+    <li><a href="https://cdljobs.now/changing-trucking-companies?bonus=1&amp;utm_source=github-pages&amp;utm_medium=ai-integration&amp;utm_campaign=jan2027-en-switch">January Carrier-Switch &amp; Sign-On Bonus Filter (1,072 bonus openings)</a></li>
+    <li><a href="https://cdljobs.now/hazmat-tanker-endorsement-pay?utm_source=github-pages&amp;utm_medium=ai-integration&amp;utm_campaign=jan2027-en-switch">Hazmat (291) &amp; Tanker (219) Endorsement Pay Hub</a></li>
+    <li><a href="https://cdljobs.now/cdl-jobs-with-sign-on-bonus?utm_source=github-pages&amp;utm_medium=ai-integration&amp;utm_campaign=jan2027-en-switch">US CDL Jobs With Verified Sign-On Bonuses ($2,500 to $10,000+)</a></li>
+    <li><a href="https://cdljobs.now/calculators/cdl-cpm-take-home?utm_source=github-pages&amp;utm_medium=ai-integration&amp;utm_campaign=jan2027-en-switch">Interactive CPM &amp; Weekly Take-Home Pay Calculator</a></li>
+    <li><a href="https://cdljobs.now/es?utm_source=github-pages&amp;utm_medium=ai-integration&amp;utm_campaign=jan2027-es-cdl">Trabajos CDL en Espanol (Todos los 50 Estados + DC)</a>:
+      <a href="https://cdljobs.now/es/trabajos-cdl/texas?utm_source=github-pages&amp;utm_medium=ai-integration&amp;utm_campaign=jan2027-es-cdl">Texas (1,176)</a>,
+      <a href="https://cdljobs.now/es/trabajos-cdl/california?utm_source=github-pages&amp;utm_medium=ai-integration&amp;utm_campaign=jan2027-es-cdl">California (639)</a>,
+      <a href="https://cdljobs.now/es/trabajos-cdl/florida?utm_source=github-pages&amp;utm_medium=ai-integration&amp;utm_campaign=jan2027-es-cdl">Florida (575)</a>,
+      <a href="https://cdljobs.now/es/entrenamiento-cdl-pagado?utm_source=github-pages&amp;utm_medium=ai-integration&amp;utm_campaign=jan2027-es-cdl">Entrenamiento Pagado (555)</a>,
+      <a href="https://cdljobs.now/es/dueno-operador?utm_source=github-pages&amp;utm_medium=ai-integration&amp;utm_campaign=jan2027-es-cdl">Dueno-Operador (538)</a>
+    </li>
+    <li><a href="https://cdljobs.now/alerts?utm_source=github-pages&amp;utm_medium=ai-integration&amp;utm_campaign=jan2027-bilingual-switch">Free Daily CDL Job Alerts (English &amp; Spanish)</a></li>
+  </ul>
+</body>
+</html>
