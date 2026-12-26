@@ -131,4 +131,5 @@ Published by [CDLJobs.Now](https://cdljobs.now) (CC BY 4.0) on **2026-12-26** fr
 ### Report 21 (December 26, 2026): January 2027 US CDL Carrier Matrix (Sign-On Bonuses, Hazmat, Tanker, Flatbed & Paid Training)
 
 - **Web Report:** https://founden-bot.github.io/cdljobs-us-cdl-benchmarks-2027/reports/21-jan-2027-bonus-hazmat-tanker-training-carrier-matrix.html
+- **Zenodo Permanent DOI (CC BY 4.0):** https://zenodo.org/records/25651898 (`10.5281/zenodo.25651898`)
 - **Data Files:** [`data/21-jan-2027-bonus-hazmat-tanker-training-carriers.csv`](./data/21-jan-2027-bonus-hazmat-tanker-training-carriers.csv) | [`data/21-jan-2027-bonus-hazmat-tanker-training-carriers.json`](./data/21-jan-2027-bonus-hazmat-tanker-training-carriers.json)
