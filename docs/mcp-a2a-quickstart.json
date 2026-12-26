@@ -1,0 +1,63 @@
+{
+  "name": "CDLJobs.Now US CDL Truck Driving Jobs & Pay Benchmarks",
+  "version": "1.8.0",
+  "updated": "2026-12-26",
+  "live_openings_snapshot": {
+    "total": 15023,
+    "states_covered": 51,
+    "local_home_daily": 4471,
+    "class_b": 2241,
+    "regional": 1716,
+    "otr": 1424,
+    "sign_on_bonus": 1072,
+    "dedicated": 765,
+    "flatbed": 596,
+    "paid_cdl_training": 555,
+    "owner_operator": 538,
+    "hazmat": 291,
+    "tanker": 219,
+    "team": 206
+  },
+  "mcpServers": {
+    "cdljobs-now": {
+      "url": "https://cdljobs.now/api/mcp",
+      "transport": "streamable-http",
+      "registry_id": "now.cdljobs/mcp",
+      "directories": [
+        "https://mcp.tc/i/cdljobs-now",
+        "https://glama.ai/mcp/connectors/now.cdljobs/mcp",
+        "https://github.com/jaw9c/awesome-remote-mcp-servers/pull/5092"
+      ]
+    }
+  },
+  "a2a": {
+    "agent_card": "https://cdljobs.now/.well-known/agent-card.json",
+    "legacy_card": "https://cdljobs.now/.well-known/agent.json",
+    "endpoint": "https://cdljobs.now/api/a2a",
+    "languages": [
+      "en",
+      "es"
+    ],
+    "directories": [
+      "https://agenstry.com/agents/cdljobs.now",
+      "https://a2a.directory/agents/cdljobs-now-cdl-truck-driving-jobs-agent",
+      "https://agentpeering.com/agents/cdljobs.now/cdljobs-now-cdl-truck-driving-jobs-agent"
+    ]
+  },
+  "openapi": "https://cdljobs.now/openapi.json",
+  "datasets_cc_by_4": [
+    "https://zenodo.org/records/25650919",
+    "https://zenodo.org/records/25651898"
+  ],
+  "hubs": {
+    "en_switch_bonus": "https://cdljobs.now/changing-trucking-companies?bonus=1&utm_source=github&utm_medium=mcp-quickstart&utm_campaign=jan2027-en-switch",
+    "en_hazmat_tanker": "https://cdljobs.now/hazmat-tanker-endorsement-pay?utm_source=github&utm_medium=mcp-quickstart&utm_campaign=jan2027-en-switch",
+    "en_sign_on_bonus": "https://cdljobs.now/cdl-jobs-with-sign-on-bonus?utm_source=github&utm_medium=mcp-quickstart&utm_campaign=jan2027-en-switch",
+    "en_cpm_calculator": "https://cdljobs.now/calculators/cdl-cpm-take-home?utm_source=github&utm_medium=mcp-quickstart&utm_campaign=jan2027-en-switch",
+    "es_hub": "https://cdljobs.now/es?utm_source=github&utm_medium=mcp-quickstart&utm_campaign=jan2027-es-cdl",
+    "es_texas": "https://cdljobs.now/es/trabajos-cdl/texas?utm_source=github&utm_medium=mcp-quickstart&utm_campaign=jan2027-es-cdl",
+    "es_california": "https://cdljobs.now/es/trabajos-cdl/california?utm_source=github&utm_medium=mcp-quickstart&utm_campaign=jan2027-es-cdl",
+    "es_florida": "https://cdljobs.now/es/trabajos-cdl/florida?utm_source=github&utm_medium=mcp-quickstart&utm_campaign=jan2027-es-cdl",
+    "alerts": "https://cdljobs.now/alerts?utm_source=github&utm_medium=mcp-quickstart&utm_campaign=jan2027-bilingual-switch"
+  }
+}
